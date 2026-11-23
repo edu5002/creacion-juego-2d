@@ -30,7 +30,7 @@ public class PlantaCorrupta : MonoBehaviour
 
     [Header("Orientación")]
     public bool spriteMiraDerecha = true;
-    
+
     [Header("Sonidos de ataque")]
     public AudioClip sonidoLatigazo;
     public AudioClip sonidoEspina;
@@ -68,14 +68,27 @@ public class PlantaCorrupta : MonoBehaviour
     {
         if (jugador == null)
         {
-            Debug.LogWarning(
-                "Asigna a Elián en el campo Jugador de la planta.",
-                this
-            );
-            return;
+            foreach (PlayerVida candidato in FindObjectsByType<PlayerVida>())
+            {
+                if (candidato.isActiveAndEnabled &&
+                    candidato.gameObject.scene == gameObject.scene)
+                {
+                    jugador = candidato;
+                    break;
+                }
+            }
         }
 
-        colliderJugador = jugador.GetComponent<Collider2D>();
+        if (jugador != null)
+        {
+            colliderJugador = jugador.GetComponent<Collider2D>();
+        }
+        else
+        {
+            Debug.LogWarning(
+                "La planta no encontró a Elián en la escena.", this
+            );
+        }
     }
 
     private Vector2 PosicionJugador()
@@ -253,7 +266,8 @@ public class PlantaCorrupta : MonoBehaviour
             return;
 
         efectoAplicado = true;
-        if (fuenteAudio != null && sonidoEspina != null){
+        if (fuenteAudio != null && sonidoEspina != null)
+        {
             fuenteAudio.PlayOneShot(
                 sonidoEspina,
                 volumenEspina

@@ -154,12 +154,12 @@ TextureImporter:
       name: atk_limo_0
       rect:
         serializedVersion: 2
-        x: 31
-        y: 218
-        width: 385
-        height: 287
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 52
+        y: 0
+        width: 370
+        height: 682
+      alignment: 9
+      pivot: {x: 0.5, y: 0.367}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -176,12 +176,12 @@ TextureImporter:
       name: atk_limo_1
       rect:
         serializedVersion: 2
-        x: 510
-        y: 218
-        width: 528
-        height: 288
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 515
+        y: 0
+        width: 489
+        height: 682
+      alignment: 9
+      pivot: {x: 0.5, y: 0.367}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -198,19 +198,19 @@ TextureImporter:
       name: atk_limo_2
       rect:
         serializedVersion: 2
-        x: 810
-        y: 160
-        width: 6
-        height: 11
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 1086
+        y: 0
+        width: 592
+        height: 682
+      alignment: 9
+      pivot: {x: 0.5, y: 0.367}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2151fb003ed3b0480800000000000000
+      spriteID: 9d84575f2296f154a9eda3254514e76c
       internalID: -8931977390779853550
       vertices: []
       indices: 
@@ -220,218 +220,20 @@ TextureImporter:
       name: atk_limo_3
       rect:
         serializedVersion: 2
-        x: 822
-        y: 93
-        width: 14
-        height: 20
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 1763
+        y: 3
+        width: 409
+        height: 682
+      alignment: 9
+      pivot: {x: 0.5, y: 0.367}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e4c41e931293501c0800000000000000
+      spriteID: 01a94df7778c0ef4a8e8d66c1a57b090
       internalID: -4538158234638136242
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: atk_limo_4
-      rect:
-        serializedVersion: 2
-        x: 1084
-        y: 218
-        width: 594
-        height: 287
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e0e8944af9f722d10800000000000000
-      internalID: 2099380699940883982
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: atk_limo_5
-      rect:
-        serializedVersion: 2
-        x: 1335
-        y: 85
-        width: 106
-        height: 38
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 851ba32c57276d9c0800000000000000
-      internalID: -3902806176974589608
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: atk_limo_6
-      rect:
-        serializedVersion: 2
-        x: 1437
-        y: 108
-        width: 16
-        height: 18
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6e0a5cb9500ae0a80800000000000000
-      internalID: -8498679500852846362
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: atk_limo_7
-      rect:
-        serializedVersion: 2
-        x: 1462
-        y: 108
-        width: 25
-        height: 20
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 39d44dc1614527280800000000000000
-      internalID: -9047076247484215917
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: atk_limo_8
-      rect:
-        serializedVersion: 2
-        x: 1486
-        y: 118
-        width: 21
-        height: 37
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 64f0ae4d27fe11090800000000000000
-      internalID: -8065402181166428346
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: atk_limo_9
-      rect:
-        serializedVersion: 2
-        x: 1717
-        y: 218
-        width: 422
-        height: 287
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5808243eedb4861a0800000000000000
-      internalID: -6816114615357636475
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: atk_limo_10
-      rect:
-        serializedVersion: 2
-        x: 1953
-        y: 85
-        width: 45
-        height: 33
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 29a2ce73c9a92eac0800000000000000
-      internalID: -3827326737567700334
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: atk_limo_11
-      rect:
-        serializedVersion: 2
-        x: 2001
-        y: 97
-        width: 19
-        height: 15
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0f9c2354d81ccf830800000000000000
-      internalID: 4106369772750555632
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: atk_limo_12
-      rect:
-        serializedVersion: 2
-        x: 2124
-        y: 142
-        width: 19
-        height: 59
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a9f396ee393d86f00800000000000000
-      internalID: 1110369940460355482
       vertices: []
       indices: 
       edges: []
@@ -448,21 +250,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":543.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":367.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       atk_limo_0: -2218191329551246058
       atk_limo_1: -7961137526310485113
-      atk_limo_10: -3827326737567700334
-      atk_limo_11: 4106369772750555632
-      atk_limo_12: 1110369940460355482
       atk_limo_2: -8931977390779853550
       atk_limo_3: -4538158234638136242
-      atk_limo_4: 2099380699940883982
-      atk_limo_5: -3902806176974589608
-      atk_limo_6: -8498679500852846362
-      atk_limo_7: -9047076247484215917
-      atk_limo_8: -8065402181166428346
-      atk_limo_9: -6816114615357636475
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

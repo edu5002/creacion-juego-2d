@@ -1,0 +1,2134 @@
+fileFormatVersion: 2
+guid: 652338281f808b04ab7fe5286ebcec2c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5556588857362101733
+    second: Base ranuras_0
+  - first:
+      213: 5441911176035277380
+    second: Base ranuras_1
+  - first:
+      213: 143391880602793503
+    second: Base ranuras_2
+  - first:
+      213: 2002205350245532682
+    second: Base ranuras_3
+  - first:
+      213: 7155644025246861531
+    second: Base ranuras_4
+  - first:
+      213: 4321677236437347744
+    second: Base ranuras_5
+  - first:
+      213: -7592801633339790195
+    second: Base ranuras_6
+  - first:
+      213: -3246388074582274888
+    second: Base ranuras_7
+  - first:
+      213: -5710709817603778538
+    second: Base ranuras_8
+  - first:
+      213: 806250519543874619
+    second: Base ranuras_9
+  - first:
+      213: 9058819717571135172
+    second: Base ranuras_10
+  - first:
+      213: 5668429645777352562
+    second: Base ranuras_11
+  - first:
+      213: -8276984101680149634
+    second: Base ranuras_12
+  - first:
+      213: -2141124292236701523
+    second: Base ranuras_13
+  - first:
+      213: 7993902587987797549
+    second: Base ranuras_14
+  - first:
+      213: -673571314151784257
+    second: Base ranuras_15
+  - first:
+      213: 20027704159560236
+    second: Base ranuras_16
+  - first:
+      213: 845083770517508340
+    second: Base ranuras_17
+  - first:
+      213: -2934793567618136244
+    second: Base ranuras_18
+  - first:
+      213: 7058326857567505365
+    second: Base ranuras_19
+  - first:
+      213: -1123387100268310538
+    second: Base ranuras_20
+  - first:
+      213: -1067714617232196150
+    second: Base ranuras_21
+  - first:
+      213: -3603380318725284704
+    second: Base ranuras_22
+  - first:
+      213: 9163690286746563626
+    second: Base ranuras_23
+  - first:
+      213: -6806547833207004528
+    second: Base ranuras_24
+  - first:
+      213: -1085892428192692632
+    second: Base ranuras_25
+  - first:
+      213: 6387278559606122571
+    second: Base ranuras_26
+  - first:
+      213: 6671590125489823192
+    second: Base ranuras_27
+  - first:
+      213: -6369597851096204138
+    second: Base ranuras_28
+  - first:
+      213: -2679397664440243070
+    second: Base ranuras_29
+  - first:
+      213: -2842765163262844198
+    second: Base ranuras_30
+  - first:
+      213: 411205505888059989
+    second: Base ranuras_31
+  - first:
+      213: -8863027528758066901
+    second: Base ranuras_32
+  - first:
+      213: -1832278042477769376
+    second: Base ranuras_33
+  - first:
+      213: 1845498471860882894
+    second: Base ranuras_34
+  - first:
+      213: -7513797643548110770
+    second: Base ranuras_35
+  - first:
+      213: 5237637086832849432
+    second: Base ranuras_36
+  - first:
+      213: 6287101585083240977
+    second: Base ranuras_37
+  - first:
+      213: 6666859957989903390
+    second: Base ranuras_38
+  - first:
+      213: -3574965105257610339
+    second: Base ranuras_39
+  - first:
+      213: 8293454230698734862
+    second: Base ranuras_40
+  - first:
+      213: -4221512051388172369
+    second: Base ranuras_41
+  - first:
+      213: 3000931940016995219
+    second: Base ranuras_42
+  - first:
+      213: 5002538822736082113
+    second: Base ranuras_43
+  - first:
+      213: -6400224413017327438
+    second: Base ranuras_44
+  - first:
+      213: -5599872491797801743
+    second: Base ranuras_45
+  - first:
+      213: 2370742462436840609
+    second: Base ranuras_46
+  - first:
+      213: -4822635053265849119
+    second: Base ranuras_47
+  - first:
+      213: 6339532212733826699
+    second: Base ranuras_48
+  - first:
+      213: -9113032257872556732
+    second: Base ranuras_49
+  - first:
+      213: -4841974966655104948
+    second: Base ranuras_50
+  - first:
+      213: -6948807423221822836
+    second: Base ranuras_51
+  - first:
+      213: -965435203837992358
+    second: Base ranuras_52
+  - first:
+      213: 7582150796441568007
+    second: Base ranuras_53
+  - first:
+      213: -8439767311168128441
+    second: Base ranuras_54
+  - first:
+      213: 2448503909349086749
+    second: Base ranuras_55
+  - first:
+      213: 6183357824897727366
+    second: Base ranuras_56
+  - first:
+      213: 6069326174693794491
+    second: Base ranuras_57
+  - first:
+      213: 6186182992387315759
+    second: Base ranuras_58
+  - first:
+      213: 378381209723865334
+    second: Base ranuras_59
+  - first:
+      213: 4465058558807368743
+    second: Base ranuras_60
+  - first:
+      213: 7527354796594884929
+    second: Base ranuras_61
+  - first:
+      213: 3341017873093626952
+    second: Base ranuras_62
+  - first:
+      213: -1064131803979118659
+    second: Base ranuras_63
+  - first:
+      213: 6820144323934897548
+    second: Base ranuras_64
+  - first:
+      213: -8506424086962346792
+    second: Base ranuras_65
+  - first:
+      213: 1684613512911349785
+    second: Base ranuras_66
+  - first:
+      213: -397284124758980633
+    second: Base ranuras_67
+  - first:
+      213: 8657149568157835746
+    second: Base ranuras_68
+  - first:
+      213: -1005729167084716065
+    second: Base ranuras_69
+  - first:
+      213: -699158366006290922
+    second: Base ranuras_70
+  - first:
+      213: -2501249754308491810
+    second: Base ranuras_71
+  - first:
+      213: -6129824335245006034
+    second: Base ranuras_72
+  - first:
+      213: 7463491933875020271
+    second: Base ranuras_73
+  - first:
+      213: -1515256616406172709
+    second: Base ranuras_74
+  - first:
+      213: -1809049771213079806
+    second: Base ranuras_75
+  - first:
+      213: -3032592768328245745
+    second: Base ranuras_76
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Base ranuras_0
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 601
+        width: 182
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e536fd2028fc1d40800000000000000
+      internalID: 5556588857362101733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_1
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 566
+        width: 269
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a9fc2d16d858b40800000000000000
+      internalID: 5441911176035277380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_2
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 628
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16310bd72e6df100800000000000000
+      internalID: 143391880602793503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_3
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 568
+        width: 105
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0485cc682349cb10800000000000000
+      internalID: 2002205350245532682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_4
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 600
+        width: 59
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd84cf72454fd4360800000000000000
+      internalID: 7155644025246861531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_5
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 612
+        width: 50
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad6dbf9c8ea9fb30800000000000000
+      internalID: 4321677236437347744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_6
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 608
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ca6c29423f0a690800000000000000
+      internalID: -7592801633339790195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_7
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 629
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc857b0f3382f2d0800000000000000
+      internalID: -3246388074582274888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_8
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 596
+        width: 107
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61814627dab7fb0b0800000000000000
+      internalID: -5710709817603778538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_9
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 566
+        width: 37
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3403696390603b00800000000000000
+      internalID: 806250519543874619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_10
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 626
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6c126998467bd70800000000000000
+      internalID: 9058819717571135172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_11
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 579
+        width: 44
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2773adeeabe4aae40800000000000000
+      internalID: 5668429645777352562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_12
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 372
+        width: 325
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b8cc710de322d80800000000000000
+      internalID: -8276984101680149634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_13
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 610
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da09545ecc23942e0800000000000000
+      internalID: -2141124292236701523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_14
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 612
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26a61edc0c00fe60800000000000000
+      internalID: 7993902587987797549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_15
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 608
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb00711657ef6a6f0800000000000000
+      internalID: -673571314151784257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_16
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 584
+        width: 70
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22e8104717274000800000000000000
+      internalID: 20027704159560236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_17
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 594
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0d42b36375abb00800000000000000
+      internalID: 845083770517508340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_18
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 31
+        width: 1399
+        height: 536
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c470509acc48547d0800000000000000
+      internalID: -2934793567618136244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_19
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 564
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db09ed51e634f160800000000000000
+      internalID: 7058326857567505365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_20
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 565
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff404f526de860f0800000000000000
+      internalID: -1123387100268310538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_21
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 543
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acdf16e6637be21f0800000000000000
+      internalID: -1067714617232196150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_22
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 136
+        width: 335
+        height: 391
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0acdebf01b83efdc0800000000000000
+      internalID: -3603380318725284704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_23
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 370
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24f935b3c7fb2f70800000000000000
+      internalID: 9163690286746563626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_24
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 399
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092edfeeec84a81a0800000000000000
+      internalID: -6806547833207004528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_25
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 305
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866c94107922ee0f0800000000000000
+      internalID: -1085892428192692632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_26
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 186
+        width: 67
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48aaca320c24a850800000000000000
+      internalID: 6387278559606122571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_27
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 183
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd13dc1fdf369c50800000000000000
+      internalID: 6671590125489823192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_28
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 152
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69cb1538084aa97a0800000000000000
+      internalID: -6369597851096204138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_29
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 116
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c270f250ed0dad0800000000000000
+      internalID: -2679397664440243070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_30
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 128
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2ecd745287c88d0800000000000000
+      internalID: -2842765163262844198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_31
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 144
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552842c9a35e4b500800000000000000
+      internalID: 411205505888059989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_32
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 176
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b210ed1cb63300580800000000000000
+      internalID: -8863027528758066901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_33
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 160
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d4d5404d07296e0800000000000000
+      internalID: -1832278042477769376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_34
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 159
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd4bc015178c9910800000000000000
+      internalID: 1845498471860882894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_35
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 162
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40d52e5ad0a9b790800000000000000
+      internalID: -7513797643548110770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_36
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 207
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81275172e23dfa840800000000000000
+      internalID: 5237637086832849432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_37
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 134
+        width: 17
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1129ea5c495404750800000000000000
+      internalID: 6287101585083240977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_38
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 128
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c834b2fc1758c50800000000000000
+      internalID: 6666859957989903390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_39
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 168
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9304b08d2c236ec0800000000000000
+      internalID: -3574965105257610339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_40
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 162
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0532c5aea4481370800000000000000
+      internalID: 8293454230698734862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_41
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 176
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa73af1e72d2a65c0800000000000000
+      internalID: -4221512051388172369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_42
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 144
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b36d723b375a920800000000000000
+      internalID: 3000931940016995219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_43
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 146
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4f8400e869c6540800000000000000
+      internalID: 5002538822736082113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_44
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 130
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b8b1536ec5dd27a0800000000000000
+      internalID: -6400224413017327438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_45
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 162
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f419ea53a14942b0800000000000000
+      internalID: -5599872491797801743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_46
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 162
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a49b7775b196e020800000000000000
+      internalID: 2370742462436840609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_47
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 159
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4fdb078fe821db0800000000000000
+      internalID: -4822635053265849119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_48
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 131
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86552e85fa8af750800000000000000
+      internalID: 6339532212733826699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_49
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 208
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d84d2c171088180800000000000000
+      internalID: -9113032257872556732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_50
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 160
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c484035fb69ddccb0800000000000000
+      internalID: -4841974966655104948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_51
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 200
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a04460770e09f90800000000000000
+      internalID: -6948807423221822836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_52
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 194
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5264951cc51a92f0800000000000000
+      internalID: -965435203837992358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_53
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 176
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70348573af5393960800000000000000
+      internalID: 7582150796441568007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_54
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 176
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74abed6a85cefda80800000000000000
+      internalID: -8439767311168128441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_55
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 122
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1658e33555daf120800000000000000
+      internalID: 2448503909349086749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_56
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 144
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b39205e23bfc550800000000000000
+      internalID: 6183357824897727366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_57
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 136
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2aa9ccff39a3450800000000000000
+      internalID: 6069326174693794491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_58
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 128
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f281fc0e7acb9d550800000000000000
+      internalID: 6186182992387315759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_59
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 136
+        width: 289
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8064b94b7404500800000000000000
+      internalID: 378381209723865334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_60
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 385
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724e7033a1317fd30800000000000000
+      internalID: 4465058558807368743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_61
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 384
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141fe5d4e49867860800000000000000
+      internalID: 7527354796594884929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_62
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 96
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c0af9dd0ead5e20800000000000000
+      internalID: 3341017873093626952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_63
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 98
+        width: 13
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db701a523c17b31f0800000000000000
+      internalID: -1064131803979118659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_64
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 108
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c854901c02506ae50800000000000000
+      internalID: 6820144323934897548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_65
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 93
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d468c3ac5c13f980800000000000000
+      internalID: -8506424086962346792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_66
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 101
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91867e48013f06710800000000000000
+      internalID: 1684613512911349785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_67
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 97
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7c6d481309c7af0800000000000000
+      internalID: -397284124758980633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_68
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 103
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e169792aaf542870800000000000000
+      internalID: 8657149568157835746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_69
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 112
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf7aafa6aeea02f0800000000000000
+      internalID: -1005729167084716065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_70
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 111
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616d370ab271c46f0800000000000000
+      internalID: -699158366006290922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_71
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 81
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5c8e3c996c94dd0800000000000000
+      internalID: -2501249754308491810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_72
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 98
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b2d2a8e3d7eeaa0800000000000000
+      internalID: -6129824335245006034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_73
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 101
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe12d9ede56a39760800000000000000
+      internalID: 7463491933875020271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_74
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 85
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbbc83b22ab8fae0800000000000000
+      internalID: -1515256616406172709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_75
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 95
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bb7dd51d6f4e6e0800000000000000
+      internalID: -1809049771213079806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Base ranuras_76
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 90
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e506fc1f01ae5d0800000000000000
+      internalID: -3032592768328245745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Base ranuras_0: 5556588857362101733
+      Base ranuras_1: 5441911176035277380
+      Base ranuras_10: 9058819717571135172
+      Base ranuras_11: 5668429645777352562
+      Base ranuras_12: -8276984101680149634
+      Base ranuras_13: -2141124292236701523
+      Base ranuras_14: 7993902587987797549
+      Base ranuras_15: -673571314151784257
+      Base ranuras_16: 20027704159560236
+      Base ranuras_17: 845083770517508340
+      Base ranuras_18: -2934793567618136244
+      Base ranuras_19: 7058326857567505365
+      Base ranuras_2: 143391880602793503
+      Base ranuras_20: -1123387100268310538
+      Base ranuras_21: -1067714617232196150
+      Base ranuras_22: -3603380318725284704
+      Base ranuras_23: 9163690286746563626
+      Base ranuras_24: -6806547833207004528
+      Base ranuras_25: -1085892428192692632
+      Base ranuras_26: 6387278559606122571
+      Base ranuras_27: 6671590125489823192
+      Base ranuras_28: -6369597851096204138
+      Base ranuras_29: -2679397664440243070
+      Base ranuras_3: 2002205350245532682
+      Base ranuras_30: -2842765163262844198
+      Base ranuras_31: 411205505888059989
+      Base ranuras_32: -8863027528758066901
+      Base ranuras_33: -1832278042477769376
+      Base ranuras_34: 1845498471860882894
+      Base ranuras_35: -7513797643548110770
+      Base ranuras_36: 5237637086832849432
+      Base ranuras_37: 6287101585083240977
+      Base ranuras_38: 6666859957989903390
+      Base ranuras_39: -3574965105257610339
+      Base ranuras_4: 7155644025246861531
+      Base ranuras_40: 8293454230698734862
+      Base ranuras_41: -4221512051388172369
+      Base ranuras_42: 3000931940016995219
+      Base ranuras_43: 5002538822736082113
+      Base ranuras_44: -6400224413017327438
+      Base ranuras_45: -5599872491797801743
+      Base ranuras_46: 2370742462436840609
+      Base ranuras_47: -4822635053265849119
+      Base ranuras_48: 6339532212733826699
+      Base ranuras_49: -9113032257872556732
+      Base ranuras_5: 4321677236437347744
+      Base ranuras_50: -4841974966655104948
+      Base ranuras_51: -6948807423221822836
+      Base ranuras_52: -965435203837992358
+      Base ranuras_53: 7582150796441568007
+      Base ranuras_54: -8439767311168128441
+      Base ranuras_55: 2448503909349086749
+      Base ranuras_56: 6183357824897727366
+      Base ranuras_57: 6069326174693794491
+      Base ranuras_58: 6186182992387315759
+      Base ranuras_59: 378381209723865334
+      Base ranuras_6: -7592801633339790195
+      Base ranuras_60: 4465058558807368743
+      Base ranuras_61: 7527354796594884929
+      Base ranuras_62: 3341017873093626952
+      Base ranuras_63: -1064131803979118659
+      Base ranuras_64: 6820144323934897548
+      Base ranuras_65: -8506424086962346792
+      Base ranuras_66: 1684613512911349785
+      Base ranuras_67: -397284124758980633
+      Base ranuras_68: 8657149568157835746
+      Base ranuras_69: -1005729167084716065
+      Base ranuras_7: -3246388074582274888
+      Base ranuras_70: -699158366006290922
+      Base ranuras_71: -2501249754308491810
+      Base ranuras_72: -6129824335245006034
+      Base ranuras_73: 7463491933875020271
+      Base ranuras_74: -1515256616406172709
+      Base ranuras_75: -1809049771213079806
+      Base ranuras_76: -3032592768328245745
+      Base ranuras_8: -5710709817603778538
+      Base ranuras_9: 806250519543874619
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

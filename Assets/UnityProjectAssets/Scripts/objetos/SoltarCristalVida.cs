@@ -39,12 +39,39 @@ public class SoltarCristalVida : MonoBehaviour
         fallosPorNivel.Clear();
     }
 
+    private void Awake()
+    {
+        ResolverJugador();
+    }
+
+    private void ResolverJugador()
+    {
+        // Una referencia al prefab del jugador no representa al Elian de la escena.
+        if (jugador != null && jugador.gameObject.scene.IsValid())
+            return;
+
+        jugador = null;
+        PlayerVida[] candidatos = FindObjectsByType<PlayerVida>();
+
+        foreach (PlayerVida candidato in candidatos)
+        {
+            if (candidato.isActiveAndEnabled && candidato.gameObject.scene == gameObject.scene)
+            {
+                jugador = candidato;
+                return;
+            }
+        }
+    }
+
     public void IntentarSoltar()
     {
         if (procesado)
             return;
 
         procesado = true;
+
+        // Reintenta si el enemigo aparecio antes de que se creara el jugador.
+        ResolverJugador();
 
         if (!isActiveAndEnabled ||
             jugador == null ||

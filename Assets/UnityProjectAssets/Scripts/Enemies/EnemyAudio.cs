@@ -23,7 +23,6 @@ public class EnemyAudio : MonoBehaviour
 
         fuente.playOnAwake = false;
         fuente.loop = false;
-        fuente.spatialBlend = 0f;
     }
 
     public void ReproducirDanio()
@@ -57,7 +56,11 @@ public class EnemyAudio : MonoBehaviour
 
         audioMuerte.playOnAwake = false;
         audioMuerte.loop = false;
-        audioMuerte.spatialBlend = 0f;
+        audioMuerte.spatialBlend = fuente.spatialBlend;
+        audioMuerte.rolloffMode = fuente.rolloffMode;
+        audioMuerte.minDistance = fuente.minDistance;
+        audioMuerte.maxDistance = fuente.maxDistance;
+        audioMuerte.dopplerLevel = fuente.dopplerLevel;
         audioMuerte.volume = fuente.volume * volumenMuerte;
         audioMuerte.outputAudioMixerGroup =
             fuente.outputAudioMixerGroup;

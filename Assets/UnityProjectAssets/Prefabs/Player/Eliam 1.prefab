@@ -151,7 +151,7 @@ MonoBehaviour:
   radioAtaque: 0.5
   capasEnemigos:
     serializedVersion: 2
-    m_Bits: 128
+    m_Bits: 640
 --- !u!114 &2853950948717215429
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -165,7 +165,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   velocidad: 5
-  fuerzaSalto: 6
+  fuerzaSalto: 6.5
   tiempoCoyote: 0.12
 --- !u!114 &5048917059696907173
 MonoBehaviour:
@@ -210,7 +210,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
@@ -428,7 +428,7 @@ Transform:
   m_GameObject: {fileID: 8353089512626898561}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.867, y: -0.249, z: 0}
+  m_LocalPosition: {x: 0.79, y: -0.249, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

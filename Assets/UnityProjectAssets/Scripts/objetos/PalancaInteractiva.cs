@@ -14,15 +14,33 @@ public class PalancaInteractiva : MonoBehaviour
 
     [SerializeField] private UnityEvent alActivar = new UnityEvent();
 
+    [Header("Guardado permanente")]
+    [Tooltip("ID unico de esta palanca dentro de la escena.")]
+    [SerializeField] private string idGuardado = "";
+    [SerializeField] private Sprite spriteActivadaGuardada;
+    [SerializeField] private SpriteRenderer imagenPalanca;
+
     private Animator animador;
     private bool activada;
-    private AudioSource fuenteAudio;
 
     private void Awake()
     {
         animador = GetComponent<Animator>();
         MostrarAviso(false);
-        fuenteAudio = GetComponent<AudioSource>();
+        if (imagenPalanca == null)
+            imagenPalanca = GetComponentInChildren<SpriteRenderer>();
+        if (GuardadoPartida.EstadoConseguido(gameObject.scene.name, "palanca", idGuardado))
+        {
+            activada = true;
+            // Las puertas restauran su propio estado; no repetimos alActivar.
+            if (imagenPalanca != null && spriteActivadaGuardada != null)
+            {
+                animador.enabled = false;
+                imagenPalanca.sprite = spriteActivadaGuardada;
+            }
+            else
+                Debug.LogWarning("Asigna el sprite final de la palanca en " + name, this);
+        }
     }
 
     private void Update()
@@ -47,9 +65,8 @@ public class PalancaInteractiva : MonoBehaviour
             MostrarAviso(false);
 
             animador.SetTrigger("Activar");
-            if (fuenteAudio !=null && fuenteAudio.clip != null)
-                fuenteAudio.Play();
             alActivar.Invoke();
+            GuardadoPartida.GuardarEstado(gameObject.scene.name, "palanca", idGuardado);
         }
     }
 

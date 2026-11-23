@@ -1,0 +1,386 @@
+fileFormatVersion: 2
+guid: 8c1ccc381d724e24ebb7e5cef76902a6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2544898742455099399
+    second: destello_disparo_0
+  - first:
+      213: -8090076418926662041
+    second: destello_disparo_1
+  - first:
+      213: 2109027397775129609
+    second: destello_disparo_2
+  - first:
+      213: -8109550716697478793
+    second: destello_disparo_3
+  - first:
+      213: -4346211313271571697
+    second: destello_disparo_4
+  - first:
+      213: -4816767550881589087
+    second: destello_disparo_5
+  - first:
+      213: 7576646290948966174
+    second: destello_disparo_6
+  - first:
+      213: 5832039708476553364
+    second: destello_disparo_7
+  - first:
+      213: 5258623272433051160
+    second: destello_disparo_8
+  - first:
+      213: 5452924719043706211
+    second: destello_disparo_9
+  - first:
+      213: 4866369407628137598
+    second: destello_disparo_10
+  - first:
+      213: -1187320837775478204
+    second: destello_disparo_11
+  - first:
+      213: 4194291443848352911
+    second: destello_disparo_12
+  - first:
+      213: 5982332041020618140
+    second: destello_disparo_13
+  - first:
+      213: 7914490366910259226
+    second: destello_disparo_14
+  - first:
+      213: 7876612556811685582
+    second: destello_disparo_15
+  - first:
+      213: 6337350187000803518
+    second: destello_disparo_16
+  - first:
+      213: -2267932332452872728
+    second: destello_disparo_17
+  - first:
+      213: -6152986249908586972
+    second: destello_disparo_18
+  - first:
+      213: -6191502298905652322
+    second: destello_disparo_19
+  - first:
+      213: 7188639715842189050
+    second: destello_disparo_20
+  - first:
+      213: 3521773903688299185
+    second: destello_disparo_21
+  - first:
+      213: 3304716692296309754
+    second: destello_disparo_22
+  - first:
+      213: 1609033380287493914
+    second: destello_disparo_23
+  - first:
+      213: 3691021369447506065
+    second: destello_disparo_24
+  - first:
+      213: 2108096137649626451
+    second: destello_disparo_25
+  - first:
+      213: 8070350122601530780
+    second: destello_disparo_26
+  - first:
+      213: 7616624808122452038
+    second: destello_disparo_27
+  - first:
+      213: -911300187278876989
+    second: destello_disparo_28
+  - first:
+      213: -2745271015306452378
+    second: destello_disparo_29
+  - first:
+      213: 6420664229537847011
+    second: destello_disparo_30
+  - first:
+      213: 6393092577319829190
+    second: destello_disparo_31
+  - first:
+      213: 1576877015140378049
+    second: destello_disparo_32
+  - first:
+      213: -7515009807947714322
+    second: destello_disparo_33
+  - first:
+      213: -7193445558276167606
+    second: destello_disparo_34
+  - first:
+      213: -8553331940296025835
+    second: destello_disparo_35
+  - first:
+      213: -7858969378466569570
+    second: destello_disparo_36
+  - first:
+      213: -3827808513223210634
+    second: destello_disparo_37
+  - first:
+      213: -7642387909148313846
+    second: destello_disparo_38
+  - first:
+      213: 7379153087480909386
+    second: destello_disparo_39
+  - first:
+      213: 212831609153704528
+    second: destello_disparo_40
+  - first:
+      213: -393376429760477697
+    second: destello_disparo_41
+  - first:
+      213: 6220116268954275263
+    second: destello_disparo_42
+  - first:
+      213: 1145969402278442861
+    second: destello_disparo_43
+  - first:
+      213: -5022454728712651316
+    second: destello_disparo_44
+  - first:
+      213: 1749885513794758912
+    second: destello_disparo_45
+  - first:
+      213: 283878804866169986
+    second: destello_disparo_46
+  - first:
+      213: 1030929472910776485
+    second: destello_disparo_47
+  - first:
+      213: 6567377138870002812
+    second: destello_disparo_48
+  - first:
+      213: 6415653763466015084
+    second: destello_disparo_49
+  - first:
+      213: 2898771503951621546
+    second: destello_disparo_50
+  - first:
+      213: -6852660526679333240
+    second: destello_disparo_51
+  - first:
+      213: 8872763607217135992
+    second: destello_disparo_52
+  - first:
+      213: 3584348380536502351
+    second: destello_disparo_53
+  - first:
+      213: 2446560587072517597
+    second: destello_disparo_54
+  - first:
+      213: -6506435433260370820
+    second: destello_disparo_55
+  - first:
+      213: -4473576114547511398
+    second: destello_disparo_56
+  - first:
+      213: -6603077187908703610
+    second: destello_disparo_57
+  - first:
+      213: 8708361712597872042
+    second: destello_disparo_58
+  - first:
+      213: 5405897960860941027
+    second: destello_disparo_59
+  - first:
+      213: 2748562333370766881
+    second: destello_disparo_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: destello_disparo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff10a2c314beacd0800000000000000
+      internalID: -2544898742455099399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: destello_disparo_1
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76eac1c2c564abf80800000000000000
+      internalID: -8090076418926662041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: destello_disparo_2
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90cf3f18e35c44d10800000000000000
+      internalID: 2109027397775129609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 13d0bfe0f48d3e54caed91696e7c9178
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":1.0},"gridSpriteSize":{"x":724.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      destello_disparo_0: -2544898742455099399
+      destello_disparo_1: -8090076418926662041
+      destello_disparo_2: 2109027397775129609
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

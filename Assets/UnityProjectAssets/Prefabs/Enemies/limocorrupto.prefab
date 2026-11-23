@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 3674182786552498054}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.03, y: -0.284, z: 0}
+  m_LocalPosition: {x: 0.03, y: 0.048, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -98,7 +98,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.17496538, y: -0.19282764}
+  m_Offset: {x: -0.00034236908, y: 0.3322158}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -108,7 +108,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.2291784, y: 0.4142388}
+  m_Size: {x: 0.82681465, y: 0.4547205}
   m_EdgeRadius: 0
 --- !u!114 &5944459278644936620
 MonoBehaviour:
@@ -123,6 +123,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyContactDamage
   danio: 1
+  alAplicarDanio:
+    m_PersistentCalls:
+      m_Calls: []
   soloDuranteEmbestida: 1
   seguidor: {fileID: 1129793787092400465}
 --- !u!1 &6565444514366248736
@@ -142,6 +145,7 @@ GameObject:
   - component: {fileID: 1129793787092400465}
   - component: {fileID: 654813856195342504}
   - component: {fileID: 9034643251662168487}
+  - component: {fileID: 194123189003941777}
   m_Layer: 7
   m_Name: limocorrupto
   m_TagString: Untagged
@@ -220,7 +224,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 1.9733334, y: 2.2744434}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -260,17 +264,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.027381897, y: -0.14920986}
+  m_Offset: {x: -0.016563416, y: 0.388}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.3575, y: 1.8108838}
-    newSize: {x: 1, y: 1}
+    pivot: {x: 0.5, y: 0.265}
+    oldSize: {x: 1.28, y: 1.7058326}
+    newSize: {x: 1.9733334, y: 2.2744434}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.2694836, y: 0.53858685}
+  m_Size: {x: 0.9430237, y: 0.6552826}
   m_EdgeRadius: 0
 --- !u!50 &5075664182312586672
 Rigidbody2D:
@@ -353,7 +357,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemigoSeguidor
   jugador: {fileID: 0}
-  rangoDeteccion: 5
+  rangoDeteccion: 6
   velocidad: 2.5
   distanciaParada: 0.15
   distanciaAtaque: 1.2
@@ -480,3 +484,24 @@ MonoBehaviour:
   sonidoMuerte: {fileID: 8300000, guid: b42159535c18b684fa1f74f4f09bb55e, type: 3}
   volumenDanio: 0.6
   volumenMuerte: 0.7
+--- !u!114 &194123189003941777
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6565444514366248736}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10e8f0bc99f6abe46ba202b72a5b8ccd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoltarCristalVida
+  jugador: {fileID: 0}
+  prefabCristal: {fileID: 1023087466441465418, guid: 3f3f185dcba95b5428431e2de2c6adb2, type: 3}
+  puntoAparicion: {fileID: 0}
+  desplazamiento: {x: 0, y: 0.5}
+  probabilidadBase: 20
+  multiplicadorMaximo: 2.5
+  usarGarantia: 1
+  fallosAntesDeGarantizar: 3
+  cantidadCuracion: 2

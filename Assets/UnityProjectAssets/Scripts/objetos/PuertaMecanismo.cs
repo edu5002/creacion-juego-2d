@@ -26,6 +26,13 @@ public class PuertaMecanismo : MonoBehaviour
     [SerializeField, Min(0f)] private float duracionTemblor = 0.3f;
     [SerializeField, Min(0f)] private float intensidadTemblor = 0.06f;
 
+    [Header("Guardado permanente")]
+    [Tooltip("ID unico de esta puerta dentro de la escena. No cambiar tras guardar.")]
+    [SerializeField] private string idGuardado = "";
+    [Tooltip("Ultimo sprite de la animacion de apertura, para restaurar sin efectos.")]
+    [SerializeField] private Sprite spriteAbiertaGuardada;
+    [SerializeField] private SpriteRenderer imagenPuerta;
+
     private Animator animador;
     private AudioSource fuenteAudio;
     private bool abierta;
@@ -37,6 +44,26 @@ public class PuertaMecanismo : MonoBehaviour
         animador = GetComponent<Animator>();
         fuenteAudio = GetComponent<AudioSource>();
         MostrarAviso(false);
+        if (imagenPuerta == null)
+            imagenPuerta = GetComponentInChildren<SpriteRenderer>();
+        if (GuardadoPartida.EstadoConseguido(gameObject.scene.name, "puerta", idGuardado))
+            RestaurarAbierta();
+    }
+
+    private void RestaurarAbierta()
+    {
+        abierta = true;
+        FinalizarApertura();
+        if (imagenPuerta != null && spriteAbiertaGuardada != null)
+        {
+            animador.enabled = false;
+            imagenPuerta.sprite = spriteAbiertaGuardada;
+        }
+        else
+        {
+            // Mantiene la puerta utilizable; configura el sprite para verla abierta.
+            Debug.LogWarning("Asigna Imagen Puerta y Sprite Abierta Guardada en " + name, this);
+        }
     }
 
     private void Update()
@@ -92,6 +119,7 @@ public class PuertaMecanismo : MonoBehaviour
             return;
 
         abierta = true;
+        GuardadoPartida.GuardarEstado(gameObject.scene.name, "puerta", idGuardado);
         animador.SetTrigger("Abrir");
 
         if (reproducirEfectosApertura)

@@ -60,8 +60,29 @@ public class EnemigoSeguidor : MonoBehaviour
 
     private void Start()
     {
+        if (jugador == null)
+        {
+            foreach (PlayerVida candidato in FindObjectsByType<PlayerVida>())
+            {
+                if (candidato.isActiveAndEnabled &&
+                    candidato.gameObject.scene == gameObject.scene)
+                {
+                    jugador = candidato.transform;
+                    break;
+                }
+            }
+        }
+
         if (jugador != null)
+        {
             vidaJugador = jugador.GetComponentInParent<PlayerVida>();
+        }
+        else
+        {
+            Debug.LogWarning(
+                "El slime no encontró a Elián en la escena.", this
+            );
+        }
     }
 
     private void FixedUpdate()

@@ -1,0 +1,331 @@
+fileFormatVersion: 2
+guid: 15d201e3591fa6e40b325845a9ae3d6c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8400127984694497166
+    second: atkLuz_0
+  - first:
+      213: -2287425189298785649
+    second: atkLuz_1
+  - first:
+      213: 2695968000152461621
+    second: atkLuz_2
+  - first:
+      213: -8661473881696149894
+    second: atkLuz_3
+  - first:
+      213: 6032758458895810916
+    second: atkLuz_4
+  - first:
+      213: 2027992773514588956
+    second: atkLuz_5
+  - first:
+      213: 3501224411400810792
+    second: atkLuz_6
+  - first:
+      213: -1600942910327969513
+    second: atkLuz_7
+  - first:
+      213: -4999614126489112619
+    second: atkLuz_8
+  - first:
+      213: -6262700915197655646
+    second: atkLuz_9
+  - first:
+      213: -891683727374993410
+    second: atkLuz_10
+  - first:
+      213: -4859220687767193221
+    second: atkLuz_11
+  - first:
+      213: 6648191592768575225
+    second: atkLuz_12
+  - first:
+      213: -989834104261591941
+    second: atkLuz_13
+  - first:
+      213: 3760409819337634436
+    second: atkLuz_14
+  - first:
+      213: -5393844093552068526
+    second: atkLuz_15
+  - first:
+      213: 5680969677914665202
+    second: atkLuz_16
+  - first:
+      213: -6515826297700792039
+    second: atkLuz_17
+  - first:
+      213: 6584578226499660863
+    second: atkLuz_18
+  - first:
+      213: -6455742793551525191
+    second: atkLuz_19
+  - first:
+      213: -6072240204360013516
+    second: atkLuz_20
+  - first:
+      213: 1128275870433154082
+    second: atkLuz_21
+  - first:
+      213: -1450634647472197365
+    second: atkLuz_22
+  - first:
+      213: -1167298197304084385
+    second: atkLuz_23
+  - first:
+      213: 8058653611305398408
+    second: atkLuz_24
+  - first:
+      213: -3719770365179769716
+    second: atkLuz_25
+  - first:
+      213: 7223407138349212576
+    second: atkLuz_26
+  - first:
+      213: -3847248451397583819
+    second: atkLuz_27
+  - first:
+      213: 3090762909951808778
+    second: atkLuz_28
+  - first:
+      213: 6898779776132218764
+    second: atkLuz_29
+  - first:
+      213: 7343802964553995116
+    second: atkLuz_30
+  - first:
+      213: 8138936638975490550
+    second: atkLuz_31
+  - first:
+      213: 7818497015608293416
+    second: atkLuz_32
+  - first:
+      213: -963507263158979557
+    second: atkLuz_33
+  - first:
+      213: 3185502392076579762
+    second: atkLuz_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 400
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: atkLuz_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.5000001, y: 0.4680172}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270777c8a10cc6b80800000000000000
+      internalID: -8400127984694497166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atkLuz_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.44314155, y: 0.4680172}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f82b09dd8ee6140e0800000000000000
+      internalID: -2287425189298785649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atkLuz_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.3225401, y: 0.46996114}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53168eebc900a6520800000000000000
+      internalID: 2695968000152461621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atkLuz_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.32987016, y: 0.46768287}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e5d2225634cc780800000000000000
+      internalID: -8661473881696149894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2571caeac5f51b04dafda0c4a3c3fe6c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":543.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      atkLuz_0: -8400127984694497166
+      atkLuz_1: -2287425189298785649
+      atkLuz_2: 2695968000152461621
+      atkLuz_3: -8661473881696149894
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

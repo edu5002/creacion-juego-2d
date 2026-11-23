@@ -52,10 +52,12 @@ public class EnemyContactDamage : MonoBehaviour
             seguidor.RegistrarImpacto();
         }
 
-        int vidaAnterior = jugador.VidaActual;
+        int vidaAntes = jugador.VidaActual;
         jugador.RecibirDanio(danio, transform.position);
 
-        if (jugador.VidaActual < vidaAnterior)
-            alAplicarDanio.Invoke();
+        if (jugador.VidaActual < vidaAntes)
+        {
+            GetComponentInParent<MurcielagoCorrupto>()?.ConfirmarImpactoPicada();
+        }
     }
 }

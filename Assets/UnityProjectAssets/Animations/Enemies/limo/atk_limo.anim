@@ -25,9 +25,9 @@ AnimationClip:
     - time: 0.16666667
       value: {fileID: -7961137526310485113, guid: db6f30bda695fc4428adbcf9603855e7, type: 3}
     - time: 0.33333334
-      value: {fileID: 2099380699940883982, guid: db6f30bda695fc4428adbcf9603855e7, type: 3}
+      value: {fileID: -8931977390779853550, guid: db6f30bda695fc4428adbcf9603855e7, type: 3}
     - time: 0.46666667
-      value: {fileID: -6816114615357636475, guid: db6f30bda695fc4428adbcf9603855e7, type: 3}
+      value: {fileID: -4538158234638136242, guid: db6f30bda695fc4428adbcf9603855e7, type: 3}
     - time: 0.6333333
       value: {fileID: -2218191329551246058, guid: db6f30bda695fc4428adbcf9603855e7, type: 3}
     attribute: m_Sprite
@@ -55,8 +55,8 @@ AnimationClip:
     pptrCurveMapping:
     - {fileID: -2218191329551246058, guid: db6f30bda695fc4428adbcf9603855e7, type: 3}
     - {fileID: -7961137526310485113, guid: db6f30bda695fc4428adbcf9603855e7, type: 3}
-    - {fileID: 2099380699940883982, guid: db6f30bda695fc4428adbcf9603855e7, type: 3}
-    - {fileID: -6816114615357636475, guid: db6f30bda695fc4428adbcf9603855e7, type: 3}
+    - {fileID: -8931977390779853550, guid: db6f30bda695fc4428adbcf9603855e7, type: 3}
+    - {fileID: -4538158234638136242, guid: db6f30bda695fc4428adbcf9603855e7, type: 3}
     - {fileID: -2218191329551246058, guid: db6f30bda695fc4428adbcf9603855e7, type: 3}
   m_AnimationClipSettings:
     serializedVersion: 2
@@ -97,7 +97,7 @@ AnimationClip:
     floatParameter: 0
     intParameter: 0
     messageOptions: 0
-  - time: 0.65
+  - time: 0.6333333
     functionName: FinalizarAtaque
     data: 
     objectReferenceParameter: {fileID: 0}

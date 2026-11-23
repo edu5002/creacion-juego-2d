@@ -1,0 +1,626 @@
+fileFormatVersion: 2
+guid: fca81f8444bc28142b4cf9a6c2ece89d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -840545444967814675
+    second: bola_luz_0
+  - first:
+      213: 8172437847602316701
+    second: bola_luz_1
+  - first:
+      213: 7870183524849125341
+    second: bola_luz_2
+  - first:
+      213: -9001025850448753166
+    second: bola_luz_3
+  - first:
+      213: 832958461255549806
+    second: bola_luz_4
+  - first:
+      213: 4925800743286354214
+    second: bola_luz_5
+  - first:
+      213: 7643903238129380027
+    second: bola_luz_6
+  - first:
+      213: -6766256893293746343
+    second: bola_luz_7
+  - first:
+      213: 969050315418306076
+    second: bola_luz_8
+  - first:
+      213: -2112290117014808671
+    second: bola_luz_9
+  - first:
+      213: 3289294138438137409
+    second: bola_luz_10
+  - first:
+      213: -537594773469058907
+    second: bola_luz_11
+  - first:
+      213: 8904131994106978871
+    second: bola_luz_12
+  - first:
+      213: 3524548132618282319
+    second: bola_luz_13
+  - first:
+      213: 2681804541303067470
+    second: bola_luz_14
+  - first:
+      213: 2408443273960609701
+    second: bola_luz_15
+  - first:
+      213: 438410309313887352
+    second: bola_luz_16
+  - first:
+      213: 5841308848652407958
+    second: bola_luz_17
+  - first:
+      213: -154908222594118261
+    second: bola_luz_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bola_luz_0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 905
+        width: 1097
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9ee170f58c554f0800000000000000
+      internalID: -840545444967814675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bola_luz_1
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 939
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d954b474ce45a6170800000000000000
+      internalID: 8172437847602316701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bola_luz_2
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 909
+        width: 43
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd783c3c732883d60800000000000000
+      internalID: 7870183524849125341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bola_luz_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 652
+        width: 313
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fdc4e1bdaee51380800000000000000
+      internalID: -9001025850448753166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bola_luz_4
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 25
+        width: 980
+        height: 855
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e630bcbae434f8b00800000000000000
+      internalID: 832958461255549806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bola_luz_5
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 722
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62130f19da5fb5440800000000000000
+      internalID: 4925800743286354214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bola_luz_6
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 786
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbae826fe79941a60800000000000000
+      internalID: 7643903238129380027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bola_luz_7
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 719
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9572038643d6912a0800000000000000
+      internalID: -6766256893293746343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bola_luz_8
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 718
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c160dfba022c27d00800000000000000
+      internalID: 969050315418306076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bola_luz_9
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 609
+        width: 43
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a793c87453afa2e0800000000000000
+      internalID: -2112290117014808671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bola_luz_10
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 608
+        width: 41
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146316b679be5ad20800000000000000
+      internalID: 3289294138438137409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bola_luz_11
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 465
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8254ed6641a88f0800000000000000
+      internalID: -537594773469058907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bola_luz_12
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 455
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732efed5fd4d19b70800000000000000
+      internalID: 8904131994106978871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bola_luz_13
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 417
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45aa7e4ad5b9e030800000000000000
+      internalID: 3524548132618282319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bola_luz_14
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 489
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e431661850fa73520800000000000000
+      internalID: 2681804541303067470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bola_luz_15
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 439
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7d91ea5628c6120800000000000000
+      internalID: 2408443273960609701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bola_luz_16
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 447
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87cf5808adb851600800000000000000
+      internalID: 438410309313887352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bola_luz_17
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 489
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694d543037f701150800000000000000
+      internalID: 5841308848652407958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bola_luz_18
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 291
+        width: 146
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d8d73dac7a9ddf0800000000000000
+      internalID: -154908222594118261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bola_luz_0: -840545444967814675
+      bola_luz_1: 8172437847602316701
+      bola_luz_10: 3289294138438137409
+      bola_luz_11: -537594773469058907
+      bola_luz_12: 8904131994106978871
+      bola_luz_13: 3524548132618282319
+      bola_luz_14: 2681804541303067470
+      bola_luz_15: 2408443273960609701
+      bola_luz_16: 438410309313887352
+      bola_luz_17: 5841308848652407958
+      bola_luz_18: -154908222594118261
+      bola_luz_2: 7870183524849125341
+      bola_luz_3: -9001025850448753166
+      bola_luz_4: 832958461255549806
+      bola_luz_5: 4925800743286354214
+      bola_luz_6: 7643903238129380027
+      bola_luz_7: -6766256893293746343
+      bola_luz_8: 969050315418306076
+      bola_luz_9: -2112290117014808671
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -96,6 +96,14 @@ public class PlayerCombat : MonoBehaviour
 
         foreach (Collider2D impacto in impactos)
         {
+            CajaRompible caja = impacto.GetComponentInParent<CajaRompible>();
+
+            if (caja != null)
+            {
+                caja.Romper();
+                continue;
+            }
+
             EnemyVida vida = impacto.GetComponentInParent<EnemyVida>();
 
             if (vida != null && enemigosGolpeados.Add(vida))

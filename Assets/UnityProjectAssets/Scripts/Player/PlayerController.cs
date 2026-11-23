@@ -99,6 +99,16 @@ public class PlayerController : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (EnSuelo && movimientoX == 0f &&
+            (combate == null || !combate.EstaAtacando))
+        {
+            foreach (Collider2D suelo in contactosSuelo)
+            {
+                if (suelo != null && suelo.CompareTag("Balancin"))
+                    return;
+            }
+        }
+
         rb.linearVelocity = new Vector2(
             movimientoX * velocidad,
             rb.linearVelocity.y
@@ -113,8 +123,9 @@ public class PlayerController : MonoBehaviour
         animator.SetFloat("Speed", Mathf.Abs(movimientoX));
         animator.SetBool("IsGrounded", EnSuelo);
         animator.SetFloat(
-            "VerticalVelocity", rb.linearVelocity.y
-        );
+    "VerticalVelocity",
+    EnSuelo ? 0f : rb.linearVelocity.y
+);
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -152,7 +163,16 @@ public class PlayerController : MonoBehaviour
         }
 
         // Ignora contactos residuales al iniciar el salto.
-        if (saltoConsumido && rb.linearVelocity.y > 0.01f)
+        Rigidbody2D cuerpoSuelo = collision.rigidbody;
+
+        float velocidadVerticalSuelo = cuerpoSuelo != null
+            ? cuerpoSuelo.linearVelocity.y
+            : 0f;
+
+        float velocidadRelativa =
+            rb.linearVelocity.y - velocidadVerticalSuelo;
+
+        if (saltoConsumido && velocidadRelativa > 0.05f)
             sostieneAlPersonaje = false;
 
         if (sostieneAlPersonaje)

@@ -1,0 +1,331 @@
+fileFormatVersion: 2
+guid: 4b3722553576c144899f3fba812901a3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2000304209446663143
+    second: caja_0
+  - first:
+      213: 3792643575628219049
+    second: caja_1
+  - first:
+      213: 1833940731870106884
+    second: caja_2
+  - first:
+      213: -6808672971872452580
+    second: caja_3
+  - first:
+      213: 9121655046467887011
+    second: caja_4
+  - first:
+      213: -1744178743123846791
+    second: caja_5
+  - first:
+      213: -7848703997628894805
+    second: caja_6
+  - first:
+      213: -6295315851598876321
+    second: caja_7
+  - first:
+      213: -2351833098343811023
+    second: caja_8
+  - first:
+      213: -1954668540159486832
+    second: caja_9
+  - first:
+      213: -6750691454967611103
+    second: caja_10
+  - first:
+      213: 8557686278650576640
+    second: caja_11
+  - first:
+      213: -7530289095947601302
+    second: caja_12
+  - first:
+      213: 9121620720797582882
+    second: caja_13
+  - first:
+      213: -910438454683517917
+    second: caja_14
+  - first:
+      213: -5776230854557912064
+    second: caja_15
+  - first:
+      213: -8626821926638884211
+    second: caja_16
+  - first:
+      213: 6757692155036354331
+    second: caja_17
+  - first:
+      213: 7391854887311908275
+    second: caja_18
+  - first:
+      213: -5925654080983033546
+    second: caja_19
+  - first:
+      213: -4731674341560165412
+    second: caja_20
+  - first:
+      213: 8029219385774753877
+    second: caja_21
+  - first:
+      213: 5416640178028053159
+    second: caja_22
+  - first:
+      213: 6285857444285636252
+    second: caja_23
+  - first:
+      213: 2373011354710584279
+    second: caja_24
+  - first:
+      213: -3031989276206982956
+    second: caja_25
+  - first:
+      213: 1488059025050433450
+    second: caja_26
+  - first:
+      213: 2400155348247122287
+    second: caja_27
+  - first:
+      213: 6595866228576491404
+    second: caja_28
+  - first:
+      213: -1322660443760541542
+    second: caja_29
+  - first:
+      213: 2532079501613931220
+    second: caja_30
+  - first:
+      213: 8883921518669065837
+    second: caja_31
+  - first:
+      213: 7584027580114420627
+    second: caja_32
+  - first:
+      213: 8650557750422198897
+    second: caja_33
+  - first:
+      213: 5954459148574003903
+    second: caja_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: caja_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.505, y: 0.191}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e379c6941282cb10800000000000000
+      internalID: 2000304209446663143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caja_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.505, y: 0.191}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2ccfcdc3d22a430800000000000000
+      internalID: 3792643575628219049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caja_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.505, y: 0.191}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405dc360167737910800000000000000
+      internalID: 1833940731870106884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caja_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.505, y: 0.191}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c104db7810cb281a0800000000000000
+      internalID: -6808672971872452580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 79cf3f83d8a2a5348a363db666107ad7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":543.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5049999952316284,"y":0.19099999964237213},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      caja_0: 2000304209446663143
+      caja_1: 3792643575628219049
+      caja_2: 1833940731870106884
+      caja_3: -6808672971872452580
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

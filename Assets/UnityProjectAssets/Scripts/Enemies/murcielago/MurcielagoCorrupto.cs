@@ -48,6 +48,7 @@ public class MurcielagoCorrupto : MonoBehaviour
 
     private Rigidbody2D cuerpo;
     private EnemyVida vida;
+    private AudioMurcielago audioMurcielago;
     private EstadoMurcielago estado;
     private bool vaHaciaB = true;
     private float esperaRestante;
@@ -58,6 +59,7 @@ public class MurcielagoCorrupto : MonoBehaviour
     {
         cuerpo = GetComponent<Rigidbody2D>();
         vida = GetComponent<EnemyVida>();
+        audioMurcielago = GetComponent<AudioMurcielago>();
         if (vida != null)
             vida.AlMorir += PrepararMuerte;
         CambiarEstado(EstadoMurcielago.Patrulla);
@@ -151,7 +153,7 @@ public class MurcielagoCorrupto : MonoBehaviour
     {
         if (!isActiveAndEnabled || estado != EstadoMurcielago.Picada)
             return;
-
+        audioMurcielago?.ReproducirAtaque();
         IniciarSubida();
     }
 
@@ -301,6 +303,22 @@ public class MurcielagoCorrupto : MonoBehaviour
                 : (int)nuevoEstado;
 
             animador.SetInteger(ParametroEstado, estadoVisual);
+        }
+        if (audioMurcielago == null)
+            return;
+
+        switch (nuevoEstado)
+        {
+            case EstadoMurcielago.Aviso:
+                break;
+
+            case EstadoMurcielago.Picada:
+                audioMurcielago.ReproducirPicada();
+                break;
+
+            case EstadoMurcielago.Aturdido:
+                audioMurcielago.ReproducirAturdido();
+                break;
         }
     }
 

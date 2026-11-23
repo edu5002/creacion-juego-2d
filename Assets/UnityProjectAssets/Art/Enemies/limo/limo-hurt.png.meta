@@ -172,9 +172,9 @@ TextureImporter:
         x: 0
         y: 0
         width: 724
-        height: 724
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        height: 682
+      alignment: 9
+      pivot: {x: 0.5, y: 0.267}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -194,9 +194,9 @@ TextureImporter:
         x: 724
         y: 0
         width: 724
-        height: 724
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        height: 682
+      alignment: 9
+      pivot: {x: 0.5, y: 0.267}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -216,9 +216,9 @@ TextureImporter:
         x: 1448
         y: 0
         width: 724
-        height: 724
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        height: 682
+      alignment: 9
+      pivot: {x: 0.5, y: 0.267}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -245,7 +245,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":1.0},"gridSpriteSize":{"x":724.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":1.0},"gridSpriteSize":{"x":724.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.2669999897480011},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       limo-hurt_0: 2900906164825601574
       limo-hurt_1: -8528081263600010894

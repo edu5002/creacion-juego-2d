@@ -17,11 +17,26 @@ public class PlayerVida : MonoBehaviour
     [Header("Reaparición")]
     public float esperaTrasMuerte = 0.5f;
     public float proteccionAlReaparecer = 2f;
+
+    [System.Serializable]
+    private class LimitesCheckpoint
+    {
+        public int orden;
+        public Transform inferior;
+        public Transform superior;
+        public PuertaMecanismo puertaDeRegreso;
+    }
+
+    [Header("Cámara al reaparecer")]
+    [SerializeField] private CamaraSeguimiento camaraSeguimiento;
+    [SerializeField] private LimitesCheckpoint[] limitesPorCheckpoint;
+    [SerializeField] private Rigidbody2D balancin;
     [Header("Game Over")]
     public GameOverUI gameOverUI;
 
     public int VidaActual { get; private set; }
     public bool EstaMuerto { get; private set; }
+    public event System.Action AlMorir;
 
     private Animator animator;
     private Rigidbody2D rb;
@@ -33,6 +48,7 @@ public class PlayerVida : MonoBehaviour
     private Vector3 puntoReaparicion;
     private bool reaparicionProgramada;
     private int ordenCheckpointActual = 0;
+
 
     private void Awake()
     {
@@ -109,8 +125,15 @@ public class PlayerVida : MonoBehaviour
 
         VidaActual = Mathf.Max(1, vidaMaxima);
         siguienteDanio = Time.time + proteccionAlReaparecer;
+        StartCoroutine(ActualizarCamaraAlCargar());
 
         Debug.Log($"Partida cargada: checkpoint {ordenGuardado}", this);
+    }
+    private IEnumerator ActualizarCamaraAlCargar()
+    {
+        yield return null;
+
+        ActualizarCamaraAlReaparecer(desdePartidaGuardada: true);
     }
 
     public void RecibirDanio(int cantidad, Vector2 origen)
@@ -184,6 +207,9 @@ public class PlayerVida : MonoBehaviour
 
     private void Morir()
     {
+        if (EstaMuerto)
+            return;
+
         EstaMuerto = true;
         reaparicionProgramada = false;
 
@@ -191,6 +217,7 @@ public class PlayerVida : MonoBehaviour
         animator.SetBool("muerto", true);
 
         rb.linearVelocity = Vector2.zero;
+        AlMorir?.Invoke();
     }
 
     // Evento del último cuadro del clip die.
@@ -259,6 +286,13 @@ public class PlayerVida : MonoBehaviour
             puntoReaparicion.x, puntoReaparicion.y
         );
         rb.simulated = true;
+        if (balancin != null)
+        {
+            balancin.rotation = 0f;
+            balancin.angularVelocity = 0f;
+            balancin.linearVelocity = Vector2.zero;
+        }
+        ActualizarCamaraAlReaparecer();
 
         VidaActual = Mathf.Max(1, vidaMaxima);
         EstaMuerto = false;
@@ -283,6 +317,30 @@ public class PlayerVida : MonoBehaviour
             combate.enabled = true;
 
         reaparicionProgramada = false;
+    }
+
+    private void ActualizarCamaraAlReaparecer(bool desdePartidaGuardada = false)
+    {
+        if (camaraSeguimiento == null || limitesPorCheckpoint == null)
+            return;
+
+        foreach (LimitesCheckpoint limites in limitesPorCheckpoint)
+        {
+            if (limites == null || limites.orden != ordenCheckpointActual ||
+                limites.inferior == null || limites.superior == null)
+                continue;
+
+            camaraSeguimiento.CambiarLimites(limites.inferior, limites.superior);
+            camaraSeguimiento.RecolocarEnJugador();
+            if (desdePartidaGuardada && limites.puertaDeRegreso != null)
+                limites.puertaDeRegreso.Abrir();
+            return;
+        }
+
+        Debug.LogWarning(
+            $"Faltan límites de cámara para el checkpoint {ordenCheckpointActual}.",
+            this
+        );
     }
 
     public void ReintentarDesdeCheckpoint()

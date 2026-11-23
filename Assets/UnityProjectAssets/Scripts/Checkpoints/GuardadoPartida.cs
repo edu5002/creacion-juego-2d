@@ -138,11 +138,98 @@ public static class GuardadoPartida
         return LeerCristales().recogidos.Count;
     }
 
+    // Se conserva por separado para respetar checkpoints y cristales existentes.
+    private const string ClaveProgreso = "UltimaChispa_ProgresoMecanicas_v1";
+
+    [Serializable]
+    private class EstadoGuardado
+    {
+        public string nivel;
+        public string tipo;
+        public string id;
+    }
+
+    [Serializable]
+    private class DatosProgreso
+    {
+        public bool tieneDatosLuz;
+        public bool luzDesbloqueada;
+        public int cargasLuz;
+        public List<EstadoGuardado> estados = new List<EstadoGuardado>();
+    }
+
+    private static DatosProgreso LeerProgreso()
+    {
+        string json = PlayerPrefs.GetString(ClaveProgreso, "");
+        if (string.IsNullOrEmpty(json))
+            return new DatosProgreso();
+
+        DatosProgreso datos;
+        try { datos = JsonUtility.FromJson<DatosProgreso>(json); }
+        catch (ArgumentException)
+        {
+            Debug.LogWarning("No se pudo leer el progreso de mecanicas.");
+            return new DatosProgreso();
+        }
+        if (datos == null) datos = new DatosProgreso();
+        if (datos.estados == null) datos.estados = new List<EstadoGuardado>();
+        return datos;
+    }
+
+    private static void EscribirProgreso(DatosProgreso datos, string nivel)
+    {
+        PlayerPrefs.SetString(ClaveProgreso, JsonUtility.ToJson(datos));
+        // Mantiene el ultimo checkpoint; solo crea una partida si no existe.
+        if (!HayPartida && !string.IsNullOrWhiteSpace(nivel))
+        {
+            PlayerPrefs.SetString(ClaveNivel, nivel);
+            PlayerPrefs.SetInt(ClaveCheckpoint, 0);
+        }
+        PlayerPrefs.Save();
+    }
+
+    public static bool ObtenerLuz(out bool desbloqueada, out int cargas)
+    {
+        DatosProgreso datos = LeerProgreso();
+        desbloqueada = datos.luzDesbloqueada;
+        cargas = Mathf.Max(0, datos.cargasLuz);
+        return datos.tieneDatosLuz;
+    }
+
+    public static void GuardarLuz(string nivel, bool desbloqueada, int cargas)
+    {
+        DatosProgreso datos = LeerProgreso();
+        datos.tieneDatosLuz = true;
+        datos.luzDesbloqueada = desbloqueada;
+        datos.cargasLuz = desbloqueada ? Mathf.Max(0, cargas) : 0;
+        EscribirProgreso(datos, nivel);
+    }
+
+    public static bool EstadoConseguido(string nivel, string tipo, string id)
+    {
+        if (string.IsNullOrWhiteSpace(id)) return false;
+        return LeerProgreso().estados.Exists(e =>
+            e.nivel == nivel && e.tipo == tipo && e.id == id);
+    }
+
+    public static void GuardarEstado(string nivel, string tipo, string id)
+    {
+        if (string.IsNullOrWhiteSpace(nivel) ||
+            string.IsNullOrWhiteSpace(tipo) || string.IsNullOrWhiteSpace(id))
+            return;
+        DatosProgreso datos = LeerProgreso();
+        if (datos.estados.Exists(e =>
+            e.nivel == nivel && e.tipo == tipo && e.id == id)) return;
+        datos.estados.Add(new EstadoGuardado { nivel = nivel, tipo = tipo, id = id });
+        EscribirProgreso(datos, nivel);
+    }
+
     public static void BorrarPartida()
     {
         PlayerPrefs.DeleteKey(ClaveNivel);
         PlayerPrefs.DeleteKey(ClaveCheckpoint);
         PlayerPrefs.DeleteKey(ClaveCristales);
+        PlayerPrefs.DeleteKey(ClaveProgreso);
         PlayerPrefs.Save();
     }
 }
