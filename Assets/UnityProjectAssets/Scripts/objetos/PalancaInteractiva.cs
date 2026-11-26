@@ -23,6 +23,8 @@ public class PalancaInteractiva : MonoBehaviour
     private Animator animador;
     private bool activada;
 
+    public bool Activada => activada;
+
     private void Awake()
     {
         animador = GetComponent<Animator>();
@@ -60,14 +62,17 @@ public class PalancaInteractiva : MonoBehaviour
         MostrarAviso(estaCerca);
 
         if (estaCerca && PulsarInteraccion())
-        {
-            activada = true;
-            MostrarAviso(false);
+            Activar();
+    }
 
-            animador.SetTrigger("Activar");
-            alActivar.Invoke();
-            GuardadoPartida.GuardarEstado(gameObject.scene.name, "palanca", idGuardado);
-        }
+    private void Activar()
+    {
+        activada = true;
+        MostrarAviso(false);
+
+        animador.SetTrigger("Activar");
+        GuardadoPartida.GuardarEstado(gameObject.scene.name, "palanca", idGuardado);
+        alActivar.Invoke();
     }
 
     private void MostrarAviso(bool mostrar)

@@ -41,6 +41,10 @@ public class BolaDeLuz : MonoBehaviour
             if (enemigo != null)
                 enemigo.RecibirDanio(danio, origen);
 
+            BraseroCueva brasero = impactos[0].collider.GetComponentInParent<BraseroCueva>();
+            if (brasero != null)
+                brasero.Encender();
+
             Destroy(gameObject);
             return;
         }

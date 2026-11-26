@@ -211,6 +211,84 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &68350381
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 103925382110931305, guid: 64794667132e00843bb6d4ce2675bbfa, type: 3}
+      propertyPath: m_Name
+      value: cristalLuz 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 503781419374214708, guid: 64794667132e00843bb6d4ce2675bbfa, type: 3}
+      propertyPath: visual
+      value: 
+      objectReference: {fileID: 68350382}
+    - target: {fileID: 503781419374214708, guid: 64794667132e00843bb6d4ce2675bbfa, type: 3}
+      propertyPath: idCristal
+      value: cristal_06
+      objectReference: {fileID: 0}
+    - target: {fileID: 503781419374214708, guid: 64794667132e00843bb6d4ce2675bbfa, type: 3}
+      propertyPath: controlCristales
+      value: 
+      objectReference: {fileID: 1115098421}
+    - target: {fileID: 5407278915641865787, guid: 64794667132e00843bb6d4ce2675bbfa, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 7318153075728198120, guid: d7c42bf6e8e30ce4092f5d0868653049, type: 3}
+    - target: {fileID: 7316834535340001604, guid: 64794667132e00843bb6d4ce2675bbfa, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.96
+      objectReference: {fileID: 0}
+    - target: {fileID: 7316834535340001604, guid: 64794667132e00843bb6d4ce2675bbfa, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.66
+      objectReference: {fileID: 0}
+    - target: {fileID: 7316834535340001604, guid: 64794667132e00843bb6d4ce2675bbfa, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7316834535340001604, guid: 64794667132e00843bb6d4ce2675bbfa, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7316834535340001604, guid: 64794667132e00843bb6d4ce2675bbfa, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7316834535340001604, guid: 64794667132e00843bb6d4ce2675bbfa, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7316834535340001604, guid: 64794667132e00843bb6d4ce2675bbfa, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7316834535340001604, guid: 64794667132e00843bb6d4ce2675bbfa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7316834535340001604, guid: 64794667132e00843bb6d4ce2675bbfa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7316834535340001604, guid: 64794667132e00843bb6d4ce2675bbfa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 64794667132e00843bb6d4ce2675bbfa, type: 3}
+--- !u!4 &68350382 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5594841463932243675, guid: 64794667132e00843bb6d4ce2675bbfa, type: 3}
+  m_PrefabInstance: {fileID: 68350381}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &116319078
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1235,7 +1313,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c84c7caefc3f84143bf4be1750324d9b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SalidaNivel
-  siguienteNivel: Nivel2
+  siguienteNivel: Nivel2_CuevaOscura_Prueba
   textoEntrar: {fileID: 300030552}
   fundido: {fileID: 333935353}
   duracionFundido: 1
@@ -11611,6 +11689,7 @@ SceneRoots:
   - {fileID: 1399670594}
   - {fileID: 116319078}
   - {fileID: 2145544488}
+  - {fileID: 68350381}
   - {fileID: 386786796}
   - {fileID: 130551758}
   - {fileID: 1431070852}
