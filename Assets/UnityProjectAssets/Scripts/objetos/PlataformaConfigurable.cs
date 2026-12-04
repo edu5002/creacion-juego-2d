@@ -29,6 +29,8 @@ public sealed class PlataformaConfigurable : MonoBehaviour
     [SerializeField] private bool desaparecerAlPisar;
     [SerializeField, Min(0.1f)] private float tiempoAntesDeDesaparecer = 1.5f;
     [SerializeField, Min(0.02f)] private float intervaloParpadeo = 0.12f;
+    [Tooltip("Deja 0 para que la plataforma permanezca ca?da hasta volver a cargar la escena.")]
+    [SerializeField, Min(0f)] private float tiempoRegeneracion;
 
     [Header("Transporte del jugador")]
     [Tooltip("Arrastra el objeto raíz de Elián. Si está vacío, se busca el tag Player en el objeto que tiene el Rigidbody 2D.")]
@@ -43,6 +45,7 @@ public sealed class PlataformaConfigurable : MonoBehaviour
     private float tiempoEnEstado;
     private Rigidbody2D pasajero;
     private float velocidadVerticalAnterior;
+    public float VelocidadVertical => velocidadVerticalAnterior;
     private SpriteRenderer[] visuales;
     private bool pisadaActivada;
     private bool consumida;
@@ -72,7 +75,10 @@ public sealed class PlataformaConfigurable : MonoBehaviour
         ActualizarVisibilidad();
 
         if (consumida || !mover || inicio == fin)
+        {
+            velocidadVerticalAnterior = 0f;
             return;
+        }
 
         Vector2 actual = cuerpo.position;
         Vector2 destino = haciaFin ? fin : inicio;
@@ -111,7 +117,21 @@ public sealed class PlataformaConfigurable : MonoBehaviour
     private void ActualizarVisibilidad()
     {
         if (consumida)
+        {
+            if (tiempoRegeneracion > 0f)
+            {
+                tiempoEnEstado += Time.fixedDeltaTime;
+                if (tiempoEnEstado >= tiempoRegeneracion)
+                {
+                    tiempoEnEstado = 0f;
+                    tiempoDesdePisada = 0f;
+                    consumida = false;
+                    pisadaActivada = false;
+                    CambiarVisibilidad(true);
+                }
+            }
             return;
+        }
 
         if (desaparecerAlPisar)
         {
@@ -122,6 +142,7 @@ public sealed class PlataformaConfigurable : MonoBehaviour
             if (tiempoDesdePisada >= Mathf.Max(0.1f, tiempoAntesDeDesaparecer))
             {
                 consumida = true;
+                tiempoEnEstado = 0f;
                 CambiarVisibilidad(false);
             }
             else
@@ -225,6 +246,7 @@ public sealed class PlataformaConfigurable : MonoBehaviour
     {
         apoyos.Clear();
         pasajero = null;
+        velocidadVerticalAnterior = 0f;
     }
 
     [ContextMenu("Ajustar collider a los sprites")]

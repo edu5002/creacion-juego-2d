@@ -108,7 +108,8 @@ MonoBehaviour:
   velocidad: 10
   radio: 0.12
   duracion: 1.2
-  danio: 1
+  danio: 2
   capasImpacto:
     serializedVersion: 2
-    m_Bits: 136
+    m_Bits: 137
+  prefabAudioImpacto: {fileID: 4833895901478312345, guid: 69de644b9e863c748aabe808b7e399be, type: 3}

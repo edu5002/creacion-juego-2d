@@ -8,6 +8,7 @@ public sealed class CuevaOscura : MonoBehaviour
     [SerializeField] private Light2D luzBaston;
     [SerializeField] private MeshRenderer[] capasFondo = { };
     [SerializeField] private Rect zonaOscura;
+    [SerializeField] private Rect zonaPozoProfundo;
     [SerializeField, Min(0.1f)] private float distanciaFundido = 3f;
     [SerializeField, Range(0f, 1f)] private float intensidadInterior = 0.22f;
     [SerializeField] private CargasLuz cargasLuz;
@@ -44,18 +45,26 @@ public sealed class CuevaOscura : MonoBehaviour
     private void LateUpdate()
     {
         Vector2 posicion = jugador.position;
-        float margen = Mathf.Min(
-            Mathf.Min(posicion.x - zonaOscura.xMin, zonaOscura.xMax - posicion.x),
-            Mathf.Min(posicion.y - zonaOscura.yMin, zonaOscura.yMax - posicion.y));
+        float margen = Mathf.Max(
+            MargenInterior(posicion, zonaOscura),
+            MargenInterior(posicion, zonaPozoProfundo));
         float oscuridad = Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(margen / distanciaFundido));
 
         luzGlobal.intensity = Mathf.Lerp(intensidadExterior, intensidadInterior, oscuridad);
-        bool iluminar = cargasLuz != null && cargasLuz.Desbloqueada && oscuridad > 0f;
+        bool iluminar = cargasLuz != null &&
+                cargasLuz.Desbloqueada &&
+                cargasLuz.Restantes > 0 &&
+                oscuridad > 0f;
         luzBaston.intensity = iluminar ? intensidadBaston * oscuridad : 0f;
         luzBaston.enabled = iluminar;
-        /*luzBaston.intensity = intensidadBaston * oscuridad;
-        luzBaston.enabled = oscuridad > 0f;*/
         CambiarBrilloFondo(Mathf.Lerp(1f, BrilloInteriorFondo, oscuridad));
+    }
+
+    private static float MargenInterior(Vector2 posicion, Rect zona)
+    {
+        return Mathf.Min(
+            Mathf.Min(posicion.x - zona.xMin, zona.xMax - posicion.x),
+            Mathf.Min(posicion.y - zona.yMin, zona.yMax - posicion.y));
     }
 
     private void CambiarBrilloFondo(float brillo)

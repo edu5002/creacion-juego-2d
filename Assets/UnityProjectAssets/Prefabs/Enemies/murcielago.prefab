@@ -250,9 +250,9 @@ MonoBehaviour:
   rangoVertical: 6
   tiempoAviso: 0.6
   cooldownAviso: 2
-  velocidadPicada: 35
+  velocidadPicada: 25
   tiempoMaximoPicada: 2
-  tiempoAturdido: 1.2
+  tiempoAturdido: 1.5
   velocidadSubida: 4
   hitboxDanio: {fileID: 3126798266540479303}
 --- !u!50 &7386052776526188800

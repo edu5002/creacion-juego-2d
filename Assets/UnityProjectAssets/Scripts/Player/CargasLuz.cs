@@ -13,6 +13,19 @@ public sealed class CargasLuz : MonoBehaviour
 
     public event Action AlCambiar;
 
+#if UNITY_EDITOR
+    private bool desbloqueoDePrueba;
+
+    public void DesbloquearParaPruebas()
+    {
+        if (Desbloqueada)
+            return;
+
+        desbloqueoDePrueba = true;
+        Desbloquear();
+    }
+#endif
+
     private void Awake()
     {
         if (GuardadoPartida.ObtenerLuz(out bool desbloqueada, out int cargas))
@@ -30,6 +43,10 @@ public sealed class CargasLuz : MonoBehaviour
 
     private void Guardar()
     {
+#if UNITY_EDITOR
+        if (desbloqueoDePrueba)
+            return;
+#endif
         GuardadoPartida.GuardarLuz(gameObject.scene.name, Desbloqueada, Restantes);
     }
 

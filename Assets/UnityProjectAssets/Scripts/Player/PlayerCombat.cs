@@ -17,6 +17,7 @@ public class PlayerCombat : MonoBehaviour
 
     private Animator animator;
     private PlayerController movimiento;
+    private FulgorGuardian fulgor;
 
 
     private bool isAttacking;
@@ -27,6 +28,7 @@ public class PlayerCombat : MonoBehaviour
     {
         animator = GetComponent<Animator>();
         movimiento = GetComponent<PlayerController>();
+        fulgor = GetComponent<FulgorGuardian>();
     }
 
     private void Update()
@@ -84,6 +86,8 @@ public class PlayerCombat : MonoBehaviour
             return;
 
         golpeAplicado = true;
+        int danioImpacto = Mathf.Max(1, Mathf.RoundToInt(danio *
+            (fulgor != null ? fulgor.MultiplicadorDanio : 1f)));
 
         Collider2D[] impactos = Physics2D.OverlapCircleAll(
             puntoAtaque.position,
@@ -93,6 +97,8 @@ public class PlayerCombat : MonoBehaviour
 
         HashSet<EnemyVida> enemigosGolpeados =
             new HashSet<EnemyVida>();
+
+        Dictionary<IReceptorDanio, Collider2D> receptores = null;
 
         foreach (Collider2D impacto in impactos)
         {
@@ -104,11 +110,26 @@ public class PlayerCombat : MonoBehaviour
                 continue;
             }
 
+            var receptor = impacto.GetComponentInParent<IReceptorDanio>();
+            if (receptor != null)
+            {
+                receptores ??= new Dictionary<IReceptorDanio, Collider2D>();
+                if (!receptores.TryGetValue(receptor, out Collider2D anterior) ||
+                    receptor.PrioridadImpacto(impacto) > receptor.PrioridadImpacto(anterior))
+                    receptores[receptor] = impacto;
+
+                continue;
+            }
+
             EnemyVida vida = impacto.GetComponentInParent<EnemyVida>();
 
             if (vida != null && enemigosGolpeados.Add(vida))
-                vida.RecibirDanio(danio, transform.position);
+                vida.RecibirDanio(danioImpacto, transform.position);
         }
+
+        if (receptores != null)
+            foreach (var impacto in receptores)
+                impacto.Key.RecibirImpacto(danioImpacto, transform.position, impacto.Value);
     }
 
     // Evento cerca del final de la animación.

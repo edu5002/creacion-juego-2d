@@ -24,6 +24,7 @@ public class CamaraSeguimiento : MonoBehaviour
     private float tiempoTemblor;
     private float duracionTemblor;
     private float intensidadTemblor;
+    private bool temblorSinLimites;
 
     private void Awake()
     {
@@ -78,9 +79,13 @@ public class CamaraSeguimiento : MonoBehaviour
             );
         }
 
-        transform.position = Limitar(
-            posicionSeguimiento + sacudida
-        );
+        // En la arena el encuadre ocupa todo el ancho: limitar la sacudida la anularía.
+        // Solo el desplazamiento visual puede rebasar brevemente los límites.
+        transform.position = temblorSinLimites
+            ? posicionSeguimiento + sacudida
+            : Limitar(posicionSeguimiento + sacudida);
+        if (tiempoTemblor <= 0f)
+            temblorSinLimites = false;
     }
 
     public void Sacudir(float duracion, float intensidad)
@@ -88,9 +93,18 @@ public class CamaraSeguimiento : MonoBehaviour
         if (duracion <= 0f || intensidad <= 0f)
             return;
 
+        temblorSinLimites = false;
         duracionTemblor = duracion;
         tiempoTemblor = duracion;
         intensidadTemblor = intensidad;
+    }
+
+    public void SacudirEnArena(float duracion, float intensidad)
+    {
+        if (duracion <= 0f || intensidad <= 0f)
+            return;
+        Sacudir(duracion, intensidad);
+        temblorSinLimites = true;
     }
 
     public void RecolocarEnJugador()
@@ -100,6 +114,7 @@ public class CamaraSeguimiento : MonoBehaviour
 
         velocidad = Vector3.zero;
         tiempoTemblor = 0f;
+        temblorSinLimites = false;
 
         if (!seguirVerticalmente)
             alturaInicial = jugador.position.y + desplazamiento.y;

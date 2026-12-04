@@ -8,6 +8,8 @@ public class LanzamientoDeLuz : MonoBehaviour
     [SerializeField] private Transform puntoLanzamiento;
     [SerializeField, Min(0f)] private float intervalo = 0.45f;
     [SerializeField] private CargasLuz cargasLuz;
+    [Header("Sonido")]
+    [SerializeField] private AudioSource audioLanzamiento;
 
     public bool Desbloqueado =>
         cargasLuz != null && cargasLuz.Desbloqueada;
@@ -15,6 +17,7 @@ public class LanzamientoDeLuz : MonoBehaviour
     private PlayerController movimiento;
     private PlayerCombat combate;
     private Animator animador;
+    private FulgorGuardian fulgor;
 
     private float proximoDisparo;
     private bool disparoPendiente;
@@ -24,6 +27,7 @@ public class LanzamientoDeLuz : MonoBehaviour
         movimiento = GetComponent<PlayerController>();
         combate = GetComponent<PlayerCombat>();
         animador = GetComponent<Animator>();
+        fulgor = GetComponent<FulgorGuardian>();
 
         if (cargasLuz == null)
             cargasLuz = GetComponent<CargasLuz>();
@@ -100,7 +104,13 @@ public class LanzamientoDeLuz : MonoBehaviour
             Quaternion.identity
         );
 
-        bola.Lanzar(direccion, transform.position);
+        bola.Lanzar(direccion, transform.position,
+            fulgor != null ? fulgor.MultiplicadorDanio : 1f,
+            fulgor != null ? fulgor.MultiplicadorIluminacion : 1f);
+        if (audioLanzamiento != null && audioLanzamiento.clip != null)
+        {
+            audioLanzamiento.PlayOneShot(audioLanzamiento.clip);
+        }
     }
 
     private void OnDisable()

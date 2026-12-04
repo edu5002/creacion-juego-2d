@@ -1,0 +1,394 @@
+fileFormatVersion: 2
+guid: dc5eda767bc3e8b43ab7f332a28ac70e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6778008956482917098
+    second: Muerte_J_0
+  - first:
+      213: -8644538494994160914
+    second: Muerte_J_1
+  - first:
+      213: 1952765407434873090
+    second: Muerte_J_2
+  - first:
+      213: -2869146213062224550
+    second: Muerte_J_3
+  - first:
+      213: 1359193178592259636
+    second: Muerte_J_4
+  - first:
+      213: -2811338786161853858
+    second: Muerte_J_5
+  - first:
+      213: 7712850620440756046
+    second: Muerte_J_6
+  - first:
+      213: -3506029234002564106
+    second: Muerte_J_7
+  - first:
+      213: 8714278187861797173
+    second: Muerte_J_8
+  - first:
+      213: -4636169510368350114
+    second: Muerte_J_9
+  - first:
+      213: -5227293710547337514
+    second: Muerte_J_10
+  - first:
+      213: 5245589394092120542
+    second: Muerte_J_11
+  - first:
+      213: 8739805666709231513
+    second: Muerte_J_12
+  - first:
+      213: 1128708152102656163
+    second: Muerte_J_13
+  - first:
+      213: 6521032216183266690
+    second: Muerte_J_14
+  - first:
+      213: 5769654679667532046
+    second: Muerte_J_15
+  - first:
+      213: 4194301329059951007
+    second: Muerte_J_16
+  - first:
+      213: 4905372034473007507
+    second: Muerte_J_17
+  - first:
+      213: -4478736236983129614
+    second: Muerte_J_18
+  - first:
+      213: 2627526352300673631
+    second: Muerte_J_19
+  - first:
+      213: -3449497722757381368
+    second: Muerte_J_20
+  - first:
+      213: -5671007808975691852
+    second: Muerte_J_21
+  - first:
+      213: 5284243114363706466
+    second: Muerte_J_22
+  - first:
+      213: 8185255828487121569
+    second: Muerte_J_23
+  - first:
+      213: 1061853233717329100
+    second: Muerte_J_24
+  - first:
+      213: -7450267833676466322
+    second: Muerte_J_25
+  - first:
+      213: -684325019237854342
+    second: Muerte_J_26
+  - first:
+      213: 7980304406599568717
+    second: Muerte_J_27
+  - first:
+      213: -5512159392565883013
+    second: Muerte_J_28
+  - first:
+      213: -204996069371066934
+    second: Muerte_J_29
+  - first:
+      213: -7383585813291260524
+    second: Muerte_J_30
+  - first:
+      213: 4542838057234985219
+    second: Muerte_J_31
+  - first:
+      213: 6878522786027138807
+    second: Muerte_J_32
+  - first:
+      213: 5410168209282378847
+    second: Muerte_J_33
+  - first:
+      213: -1953945915857483102
+    second: Muerte_J_34
+  - first:
+      213: -3524154430466779414
+    second: Muerte_J_35
+  - first:
+      213: 6206928212405078495
+    second: Muerte_J_36
+  - first:
+      213: 3089384232750152184
+    second: Muerte_J_37
+  - first:
+      213: 8129249132488257290
+    second: Muerte_J_38
+  - first:
+      213: 64224879002778258
+    second: Muerte_J_39
+  - first:
+      213: 6245422651492659179
+    second: Muerte_J_40
+  - first:
+      213: 9076473692887811128
+    second: Muerte_J_41
+  - first:
+      213: -514109709425325119
+    second: Muerte_J_42
+  - first:
+      213: -5609638573826324934
+    second: Muerte_J_43
+  - first:
+      213: 7195175891265308500
+    second: Muerte_J_44
+  - first:
+      213: 4537103825530908146
+    second: Muerte_J_45
+  - first:
+      213: -5187924646341628067
+    second: Muerte_J_46
+  - first:
+      213: -3627225069477396278
+    second: Muerte_J_47
+  - first:
+      213: 3711647074058856739
+    second: Muerte_J_48
+  - first:
+      213: 6216816947955698292
+    second: Muerte_J_49
+  - first:
+      213: 2965927756434594069
+    second: Muerte_J_50
+  - first:
+      213: 2318755625787084387
+    second: Muerte_J_51
+  - first:
+      213: 3022360129568969529
+    second: Muerte_J_52
+  - first:
+      213: 3487106050243117739
+    second: Muerte_J_53
+  - first:
+      213: 3382539671984337610
+    second: Muerte_J_54
+  - first:
+      213: 3295002699953764382
+    second: Muerte_J_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Muerte_J_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 539
+        height: 729
+      alignment: 9
+      pivot: {x: 0.5520397, y: 0.31881425}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae294970c33501e50800000000000000
+      internalID: 6778008956482917098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Muerte_J_1
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 0
+        width: 539
+        height: 729
+      alignment: 9
+      pivot: {x: 0.5520397, y: 0.3188142}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2eeae1a0e680880800000000000000
+      internalID: -8644538494994160914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Muerte_J_2
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 0
+        width: 539
+        height: 729
+      alignment: 9
+      pivot: {x: 0.5520397, y: 0.3188142}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20993d7bacd991b10800000000000000
+      internalID: 1952765407434873090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Muerte_J_3
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 0
+        width: 539
+        height: 729
+      alignment: 9
+      pivot: {x: 0.5520397, y: 0.3188142}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55d4c978bebe28d0800000000000000
+      internalID: -2869146213062224550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 166ce4fa60e733d4e9a368e718b31b0e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":539.0,"y":729.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.4951547086238861,"y":0.24871590733528137},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Muerte_J_0: 6778008956482917098
+      Muerte_J_1: -8644538494994160914
+      Muerte_J_2: 1952765407434873090
+      Muerte_J_3: -2869146213062224550
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

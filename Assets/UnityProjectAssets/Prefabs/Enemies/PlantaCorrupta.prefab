@@ -270,9 +270,9 @@ MonoBehaviour:
   radioGolpe: 1
   danioLatigazo: 3
   danioEspina: 2
-  esperaEntreAtaques: 0.65
-  tiempoAlertaInicial: 0.3
-  tiempoMaximoAtaque: 4
+  esperaEntreAtaques: 0.6
+  tiempoAlertaInicial: 0.6
+  tiempoMaximoAtaque: 5
   capaJugador:
     serializedVersion: 2
     m_Bits: 64
@@ -394,7 +394,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAudio
   sonidoDanio: {fileID: 8300000, guid: bf64f551ff3dab24ea01214b53fb2c11, type: 3}
-  sonidoMuerte: {fileID: 0}
+  sonidoMuerte: {fileID: 8300000, guid: e1b7317a78d81be458720b43ca46fad6, type: 3}
   volumenDanio: 0.5
   volumenMuerte: 0.7
 --- !u!114 &1573781797452054259

@@ -10,6 +10,8 @@ public class Checkpoint : MonoBehaviour
 
     [Min(1)]
     public int orden = 1;
+    [SerializeField] private string idPersistente;
+    public string IdPersistente => idPersistente;
     [Header("Sonido de activación")]
     public AudioSource fuenteAudio;
     public AudioClip sonidoActivacion;
@@ -27,12 +29,11 @@ public class Checkpoint : MonoBehaviour
 
     private void Start()
     {
-        int guardado = GuardadoPartida.ObtenerCheckpoint(
-            gameObject.scene.name
-        );
-
-        // Los altares hasta el progreso guardado aparecen encendidos.
-        if (guardado >= orden)
+        string nivel = gameObject.scene.name;
+        bool guardado = string.IsNullOrWhiteSpace(idPersistente)
+            ? GuardadoPartida.ObtenerCheckpoint(nivel) >= orden
+            : GuardadoPartida.ObtenerIdCheckpoint(nivel) == idPersistente;
+        if (guardado)
             Encender();
     }
 
@@ -57,9 +58,8 @@ public class Checkpoint : MonoBehaviour
             return;
         }
 
-        jugador.ActivarCheckpoint(
-            puntoReaparicion.position, orden
-        );
+        if (!jugador.ActivarCheckpoint(this))
+            return;
 
         Encender();
 

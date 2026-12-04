@@ -9,6 +9,8 @@ public class SalidaNivel : MonoBehaviour
 {
     [Header("Destino")]
     public string siguienteNivel = "Nivel2";
+    [SerializeField] private bool guardarInicioDestino = true;
+    [SerializeField] private string mensajeConCristales = "Pulsa E para entrar";
 
     [Header("Interfaz")]
     public GameObject textoEntrar;
@@ -105,7 +107,7 @@ public class SalidaNivel : MonoBehaviour
             }
             else if (tieneCristales)
             {
-                mensajeEntrada.text = "Pulsa E para entrar";
+                mensajeEntrada.text = mensajeConCristales;
             }
             else
             {
@@ -185,7 +187,8 @@ public class SalidaNivel : MonoBehaviour
         fundido.alpha = 1f;
         yield return null;
 
-        GuardadoPartida.GuardarInicioNivel(siguienteNivel);
+        if (guardarInicioDestino)
+            GuardadoPartida.GuardarInicioNivel(siguienteNivel);
 
         Time.timeScale = 1f;
         SceneManager.LoadSceneAsync(siguienteNivel);

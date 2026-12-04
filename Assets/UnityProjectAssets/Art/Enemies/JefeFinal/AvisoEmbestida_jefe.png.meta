@@ -1,0 +1,448 @@
+fileFormatVersion: 2
+guid: e5d6918f8aa61984fb7bafc40219a2cb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8295839536559766170
+    second: AvisoEmbestida_jefe_0
+  - first:
+      213: -4727576282611191995
+    second: AvisoEmbestida_jefe_1
+  - first:
+      213: -5059507976494274742
+    second: AvisoEmbestida_jefe_2
+  - first:
+      213: -2616535968375272748
+    second: AvisoEmbestida_jefe_3
+  - first:
+      213: 1495927866473961014
+    second: AvisoEmbestida_jefe_4
+  - first:
+      213: -3410585664853233843
+    second: AvisoEmbestida_jefe_5
+  - first:
+      213: 2548549840543782104
+    second: AvisoEmbestida_jefe_6
+  - first:
+      213: -6230968557179139427
+    second: AvisoEmbestida_jefe_7
+  - first:
+      213: 7293565076542877725
+    second: AvisoEmbestida_jefe_8
+  - first:
+      213: -2009012024726220008
+    second: AvisoEmbestida_jefe_9
+  - first:
+      213: -1890742919410448084
+    second: AvisoEmbestida_jefe_10
+  - first:
+      213: 6423306057508846538
+    second: AvisoEmbestida_jefe_11
+  - first:
+      213: -8565238501650301230
+    second: AvisoEmbestida_jefe_12
+  - first:
+      213: -67791984384452231
+    second: AvisoEmbestida_jefe_13
+  - first:
+      213: -2034685166970093548
+    second: AvisoEmbestida_jefe_14
+  - first:
+      213: 4545393320423998892
+    second: AvisoEmbestida_jefe_15
+  - first:
+      213: -7482072030504443252
+    second: AvisoEmbestida_jefe_16
+  - first:
+      213: -384838655588278048
+    second: AvisoEmbestida_jefe_17
+  - first:
+      213: -3939760735710997602
+    second: AvisoEmbestida_jefe_18
+  - first:
+      213: -6520521839236340523
+    second: AvisoEmbestida_jefe_19
+  - first:
+      213: -1323870682067078623
+    second: AvisoEmbestida_jefe_20
+  - first:
+      213: -2181946381436244826
+    second: AvisoEmbestida_jefe_21
+  - first:
+      213: 2484558458835852265
+    second: AvisoEmbestida_jefe_22
+  - first:
+      213: -8955886064785069290
+    second: AvisoEmbestida_jefe_23
+  - first:
+      213: 4802303143119823570
+    second: AvisoEmbestida_jefe_24
+  - first:
+      213: -2010292326099586884
+    second: AvisoEmbestida_jefe_25
+  - first:
+      213: -1157835622184982281
+    second: AvisoEmbestida_jefe_26
+  - first:
+      213: 9095518952511914127
+    second: AvisoEmbestida_jefe_27
+  - first:
+      213: 1877005125231613820
+    second: AvisoEmbestida_jefe_28
+  - first:
+      213: -1587106177728825783
+    second: AvisoEmbestida_jefe_29
+  - first:
+      213: -7923894723247921164
+    second: AvisoEmbestida_jefe_30
+  - first:
+      213: -5549012723989217951
+    second: AvisoEmbestida_jefe_31
+  - first:
+      213: -671857666707926297
+    second: AvisoEmbestida_jefe_32
+  - first:
+      213: 6198931076059614577
+    second: AvisoEmbestida_jefe_33
+  - first:
+      213: -4039535612485602165
+    second: AvisoEmbestida_jefe_34
+  - first:
+      213: -3481867064703807411
+    second: AvisoEmbestida_jefe_35
+  - first:
+      213: 5916605545269217611
+    second: AvisoEmbestida_jefe_36
+  - first:
+      213: -2935238624802276338
+    second: AvisoEmbestida_jefe_37
+  - first:
+      213: -1488929252203240288
+    second: AvisoEmbestida_jefe_38
+  - first:
+      213: -1602854573884850632
+    second: AvisoEmbestida_jefe_39
+  - first:
+      213: -2711075057100330674
+    second: AvisoEmbestida_jefe_40
+  - first:
+      213: -6343694984895582845
+    second: AvisoEmbestida_jefe_41
+  - first:
+      213: 7899058904382286033
+    second: AvisoEmbestida_jefe_42
+  - first:
+      213: -6241441938547884167
+    second: AvisoEmbestida_jefe_43
+  - first:
+      213: -8495752905811909929
+    second: AvisoEmbestida_jefe_44
+  - first:
+      213: 2333847203677861942
+    second: AvisoEmbestida_jefe_45
+  - first:
+      213: -7562479762590782443
+    second: AvisoEmbestida_jefe_46
+  - first:
+      213: -1606197117523646542
+    second: AvisoEmbestida_jefe_47
+  - first:
+      213: 2930358246340433137
+    second: AvisoEmbestida_jefe_48
+  - first:
+      213: -5107388591313513228
+    second: AvisoEmbestida_jefe_49
+  - first:
+      213: -429679545157611387
+    second: AvisoEmbestida_jefe_50
+  - first:
+      213: -2898428895957596083
+    second: AvisoEmbestida_jefe_51
+  - first:
+      213: 1981913337475844521
+    second: AvisoEmbestida_jefe_52
+  - first:
+      213: 605167857915877463
+    second: AvisoEmbestida_jefe_53
+  - first:
+      213: -5872360647204445088
+    second: AvisoEmbestida_jefe_54
+  - first:
+      213: -494353508658082033
+    second: AvisoEmbestida_jefe_55
+  - first:
+      213: 9173805788856485716
+    second: AvisoEmbestida_jefe_56
+  - first:
+      213: -2880287430823142409
+    second: AvisoEmbestida_jefe_57
+  - first:
+      213: -5356585610365808586
+    second: AvisoEmbestida_jefe_58
+  - first:
+      213: -7596705821762618562
+    second: AvisoEmbestida_jefe_59
+  - first:
+      213: -8597711561833815883
+    second: AvisoEmbestida_jefe_60
+  - first:
+      213: 7208331422026935361
+    second: AvisoEmbestida_jefe_61
+  - first:
+      213: -1803931802966460977
+    second: AvisoEmbestida_jefe_62
+  - first:
+      213: -4335818599051655990
+    second: AvisoEmbestida_jefe_63
+  - first:
+      213: 682270855409131616
+    second: AvisoEmbestida_jefe_64
+  - first:
+      213: -1158164259753623735
+    second: AvisoEmbestida_jefe_65
+  - first:
+      213: 9138706721020470858
+    second: AvisoEmbestida_jefe_66
+  - first:
+      213: 4225838882728298312
+    second: AvisoEmbestida_jefe_67
+  - first:
+      213: -2163972859930486653
+    second: AvisoEmbestida_jefe_68
+  - first:
+      213: 6912360260314583622
+    second: AvisoEmbestida_jefe_69
+  - first:
+      213: 8143367303073633246
+    second: AvisoEmbestida_jefe_70
+  - first:
+      213: -6386675496569155726
+    second: AvisoEmbestida_jefe_71
+  - first:
+      213: -1877842716552483889
+    second: AvisoEmbestida_jefe_72
+  - first:
+      213: -1093509300043083710
+    second: AvisoEmbestida_jefe_73
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AvisoEmbestida_jefe_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.4951547, y: 0.2487159}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a3942fa1eb02370800000000000000
+      internalID: 8295839536559766170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AvisoEmbestida_jefe_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.4951547, y: 0.2487159}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fe5623b66446eb0800000000000000
+      internalID: -4727576282611191995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AvisoEmbestida_jefe_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.4951547, y: 0.2487159}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47adc24d4409c9b0800000000000000
+      internalID: -5059507976494274742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AvisoEmbestida_jefe_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.4951547, y: 0.2487159}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da85f6566230bbd0800000000000000
+      internalID: -2616535968375272748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5384f0aaaaac3d942a1fbc17532e6863
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":543.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.4951547086238861,"y":0.24871590733528137},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      AvisoEmbestida_jefe_0: 8295839536559766170
+      AvisoEmbestida_jefe_1: -4727576282611191995
+      AvisoEmbestida_jefe_2: -5059507976494274742
+      AvisoEmbestida_jefe_3: -2616535968375272748
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

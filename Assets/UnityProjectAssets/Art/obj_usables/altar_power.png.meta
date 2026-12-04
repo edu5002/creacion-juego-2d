@@ -1,0 +1,1094 @@
+fileFormatVersion: 2
+guid: 37cd800f56f8e5547805e75420907979
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 389217479482588001
+    second: altar_power_0
+  - first:
+      213: -278140896002689424
+    second: altar_power_1
+  - first:
+      213: -8185459473329112972
+    second: altar_power_2
+  - first:
+      213: 1779324688109590520
+    second: altar_power_3
+  - first:
+      213: 4794262251530505826
+    second: altar_power_4
+  - first:
+      213: 2431998369810701699
+    second: altar_power_5
+  - first:
+      213: -2513161634463031732
+    second: altar_power_6
+  - first:
+      213: -5432376796788999937
+    second: altar_power_7
+  - first:
+      213: -5561168306319550888
+    second: altar_power_8
+  - first:
+      213: -2992063026779512139
+    second: altar_power_9
+  - first:
+      213: -2480392292886310652
+    second: altar_power_10
+  - first:
+      213: 3265646172661868750
+    second: altar_power_11
+  - first:
+      213: -1049281768254621033
+    second: altar_power_12
+  - first:
+      213: 4206858338367635106
+    second: altar_power_13
+  - first:
+      213: 209255142959925430
+    second: altar_power_14
+  - first:
+      213: -3147418592824608982
+    second: altar_power_15
+  - first:
+      213: -2583496904986990842
+    second: altar_power_16
+  - first:
+      213: -3103000243406905331
+    second: altar_power_17
+  - first:
+      213: 6377872693438628211
+    second: altar_power_18
+  - first:
+      213: 8031713444357173178
+    second: altar_power_19
+  - first:
+      213: -630956921919942789
+    second: altar_power_20
+  - first:
+      213: 3369578092434326383
+    second: altar_power_21
+  - first:
+      213: -1220689498637589004
+    second: altar_power_22
+  - first:
+      213: 3291132907179174202
+    second: altar_power_23
+  - first:
+      213: 1323741703946447780
+    second: altar_power_24
+  - first:
+      213: -2301681590241901440
+    second: altar_power_25
+  - first:
+      213: -4784877545772614994
+    second: altar_power_26
+  - first:
+      213: 6355524704896851544
+    second: altar_power_27
+  - first:
+      213: 3828793813096121126
+    second: altar_power_28
+  - first:
+      213: 1851219717253274425
+    second: altar_power_29
+  - first:
+      213: -769399360623197967
+    second: altar_power_30
+  - first:
+      213: 6876301878645610277
+    second: altar_power_31
+  - first:
+      213: -4989415487622029977
+    second: altar_power_32
+  - first:
+      213: 5145693662555769181
+    second: altar_power_33
+  - first:
+      213: -302878215601071601
+    second: altar_power_34
+  - first:
+      213: -4535055188629270461
+    second: altar_power_35
+  - first:
+      213: 8813516587885994695
+    second: altar_power_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: altar_power_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1763
+        height: 879
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16bbee44c37c66500800000000000000
+      internalID: 389217479482588001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_1
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 829
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07630482458d32cf0800000000000000
+      internalID: -278140896002689424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_2
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 741
+        width: 93
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478bcd83af7676e80800000000000000
+      internalID: -8185459473329112972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_3
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 827
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7dad6606e61b810800000000000000
+      internalID: 1779324688109590520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_4
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 807
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e4a8edd14a88240800000000000000
+      internalID: 4794262251530505826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_5
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 785
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d55eec1a130c120800000000000000
+      internalID: 2431998369810701699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_6
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 807
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ed0ba0fc47f1dd0800000000000000
+      internalID: -2513161634463031732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_7
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 769
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff83155d5125c94b0800000000000000
+      internalID: -5432376796788999937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_8
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 749
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85699a5c3e2c2d2b0800000000000000
+      internalID: -5561168306319550888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_9
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 178
+        width: 29
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b22a3f978e0a76d0800000000000000
+      internalID: -2992063026779512139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_10
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 217
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40115eee950e39dd0800000000000000
+      internalID: -2480392292886310652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_11
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 194
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8ef9354e7e15d20800000000000000
+      internalID: 3265646172661868750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_12
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 194
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ab3e58ac33071f0800000000000000
+      internalID: -1049281768254621033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_13
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 201
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aefaceae53c16a30800000000000000
+      internalID: 4206858338367635106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_14
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 194
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8cc8f917c67e200800000000000000
+      internalID: 209255142959925430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_15
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 178
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27ba3f277f1254d0800000000000000
+      internalID: -3147418592824608982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_16
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 178
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607edebb043952cd0800000000000000
+      internalID: -2583496904986990842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_17
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 176
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00e7c118bdefe4d0800000000000000
+      internalID: -3103000243406905331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_18
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 126
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371c21b5c61c28850800000000000000
+      internalID: 6377872693438628211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_19
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 138
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf63a4e2d0667f60800000000000000
+      internalID: 8031713444357173178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_20
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 136
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f4360c5046e37f0800000000000000
+      internalID: -630956921919942789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_21
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 98
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f638c7a1c6523ce20800000000000000
+      internalID: 3369578092434326383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_22
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 104
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f528a45e5d3f0fe0800000000000000
+      internalID: -1220689498637589004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_23
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 104
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39630121f37cad20800000000000000
+      internalID: 3291132907179174202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_24
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 95
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab2916f010ee5210800000000000000
+      internalID: 1323741703946447780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_25
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 63
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084439bd9c8ce00e0800000000000000
+      internalID: -2301681590241901440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_26
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 39
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaafa763933b89db0800000000000000
+      internalID: -4784877545772614994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_27
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 30
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e989ccb0c533850800000000000000
+      internalID: 6355524704896851544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_28
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 14
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623cecbefab922530800000000000000
+      internalID: 3828793813096121126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_29
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 27
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b9410568ad0b910800000000000000
+      internalID: 1851219717253274425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_30
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 17
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f044a3ab5b8255f0800000000000000
+      internalID: -769399360623197967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_31
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 31
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 527d50d50288d6f50800000000000000
+      internalID: 6876301878645610277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_32
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 15
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76dd47f8c0902cab0800000000000000
+      internalID: -4989415487622029977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_33
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 15
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d598d9f7f1d296740800000000000000
+      internalID: 5145693662555769181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_34
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 16
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ad4ec1ed5fbcbf0800000000000000
+      internalID: -302878215601071601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_35
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 16
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340d5fc655f3011c0800000000000000
+      internalID: -4535055188629270461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altar_power_36
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 15
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c225f204a6ef4a70800000000000000
+      internalID: 8813516587885994695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      altar_power_0: 389217479482588001
+      altar_power_1: -278140896002689424
+      altar_power_10: -2480392292886310652
+      altar_power_11: 3265646172661868750
+      altar_power_12: -1049281768254621033
+      altar_power_13: 4206858338367635106
+      altar_power_14: 209255142959925430
+      altar_power_15: -3147418592824608982
+      altar_power_16: -2583496904986990842
+      altar_power_17: -3103000243406905331
+      altar_power_18: 6377872693438628211
+      altar_power_19: 8031713444357173178
+      altar_power_2: -8185459473329112972
+      altar_power_20: -630956921919942789
+      altar_power_21: 3369578092434326383
+      altar_power_22: -1220689498637589004
+      altar_power_23: 3291132907179174202
+      altar_power_24: 1323741703946447780
+      altar_power_25: -2301681590241901440
+      altar_power_26: -4784877545772614994
+      altar_power_27: 6355524704896851544
+      altar_power_28: 3828793813096121126
+      altar_power_29: 1851219717253274425
+      altar_power_3: 1779324688109590520
+      altar_power_30: -769399360623197967
+      altar_power_31: 6876301878645610277
+      altar_power_32: -4989415487622029977
+      altar_power_33: 5145693662555769181
+      altar_power_34: -302878215601071601
+      altar_power_35: -4535055188629270461
+      altar_power_36: 8813516587885994695
+      altar_power_4: 4794262251530505826
+      altar_power_5: 2431998369810701699
+      altar_power_6: -2513161634463031732
+      altar_power_7: -5432376796788999937
+      altar_power_8: -5561168306319550888
+      altar_power_9: -2992063026779512139
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

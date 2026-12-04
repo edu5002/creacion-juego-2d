@@ -1,0 +1,310 @@
+fileFormatVersion: 2
+guid: 988f684fcd0664e40a29ed4cf124bd6f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 806780858157734722
+    second: ChoquealEmbestir_jefe_0
+  - first:
+      213: -7759957946392596999
+    second: ChoquealEmbestir_jefe_1
+  - first:
+      213: 833996721584159565
+    second: ChoquealEmbestir_jefe_2
+  - first:
+      213: -5422915684627239831
+    second: ChoquealEmbestir_jefe_3
+  - first:
+      213: 1690709810101087812
+    second: ChoquealEmbestir_jefe_4
+  - first:
+      213: 4247161977706051367
+    second: ChoquealEmbestir_jefe_5
+  - first:
+      213: 2696304155427815253
+    second: ChoquealEmbestir_jefe_6
+  - first:
+      213: 1892669222022205102
+    second: ChoquealEmbestir_jefe_7
+  - first:
+      213: 4266320272435723083
+    second: ChoquealEmbestir_jefe_8
+  - first:
+      213: -7159666178981022959
+    second: ChoquealEmbestir_jefe_9
+  - first:
+      213: 6333062364652111150
+    second: ChoquealEmbestir_jefe_10
+  - first:
+      213: 19554848879288948
+    second: ChoquealEmbestir_jefe_11
+  - first:
+      213: -1297107545812389020
+    second: ChoquealEmbestir_jefe_12
+  - first:
+      213: -1787345304795394591
+    second: ChoquealEmbestir_jefe_13
+  - first:
+      213: 8715810185856214120
+    second: ChoquealEmbestir_jefe_14
+  - first:
+      213: 1500758273446924205
+    second: ChoquealEmbestir_jefe_15
+  - first:
+      213: 4736146463912965404
+    second: ChoquealEmbestir_jefe_16
+  - first:
+      213: -4295881476472358674
+    second: ChoquealEmbestir_jefe_17
+  - first:
+      213: -2605443323082786664
+    second: ChoquealEmbestir_jefe_18
+  - first:
+      213: -1010240179858821352
+    second: ChoquealEmbestir_jefe_19
+  - first:
+      213: -4902580687679921298
+    second: ChoquealEmbestir_jefe_20
+  - first:
+      213: -3758015756380146516
+    second: ChoquealEmbestir_jefe_21
+  - first:
+      213: 1672352603889512115
+    second: ChoquealEmbestir_jefe_22
+  - first:
+      213: -6524729441747849348
+    second: ChoquealEmbestir_jefe_23
+  - first:
+      213: 3509914674951967846
+    second: ChoquealEmbestir_jefe_24
+  - first:
+      213: 6850476607457174099
+    second: ChoquealEmbestir_jefe_25
+  - first:
+      213: -4256821327003653029
+    second: ChoquealEmbestir_jefe_26
+  - first:
+      213: -6917051746310186154
+    second: ChoquealEmbestir_jefe_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ChoquealEmbestir_jefe_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.4951547, y: 0.2487159}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b931e7ae2423b00800000000000000
+      internalID: 806780858157734722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChoquealEmbestir_jefe_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.4951547, y: 0.2487159}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fdac4d9c571f4490800000000000000
+      internalID: -7759957946392596999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChoquealEmbestir_jefe_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.4951547, y: 0.2487159}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b3ddd7993f29b00800000000000000
+      internalID: 833996721584159565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChoquealEmbestir_jefe_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.4951547, y: 0.2487159}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c26eaaaeeedb4b0800000000000000
+      internalID: -5422915684627239831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e8c0fa50e5c7bf549b9c1bd908399ed1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":543.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.4951547086238861,"y":0.24871590733528137},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      ChoquealEmbestir_jefe_0: 806780858157734722
+      ChoquealEmbestir_jefe_1: -7759957946392596999
+      ChoquealEmbestir_jefe_2: 833996721584159565
+      ChoquealEmbestir_jefe_3: -5422915684627239831
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -17,6 +17,7 @@ public class PlayerVida : MonoBehaviour
     [Header("Reaparición")]
     public float esperaTrasMuerte = 0.5f;
     public float proteccionAlReaparecer = 2f;
+    [SerializeField] private bool requiereCheckpointIdentificado;
 
     [System.Serializable]
     private class LimitesCheckpoint
@@ -64,21 +65,59 @@ public class PlayerVida : MonoBehaviour
     }
 
 
-    public void ActivarCheckpoint(Vector3 posicion, int orden)
+    public bool ActivarCheckpoint(Checkpoint altar)
     {
-        if (EstaMuerto)
-            return;
+        if (EstaMuerto || !EsCheckpointLocal(altar))
+            return false;
 
-        if (orden > ordenCheckpointActual)
+        string id = altar.IdPersistente;
+        if (requiereCheckpointIdentificado && BuscarCheckpoint(altar.orden, id) != altar)
+            return false;
+
+        if (altar.orden > ordenCheckpointActual)
         {
-            ordenCheckpointActual = orden;
-            puntoReaparicion = posicion;
-
-            GuardadoPartida.Guardar(gameObject.scene.name, orden);
+            ordenCheckpointActual = altar.orden;
+            puntoReaparicion = altar.puntoReaparicion.position;
+            GuardadoPartida.Guardar(gameObject.scene.name, altar.orden, id);
         }
 
         VidaActual = Mathf.Max(1, vidaMaxima);
         siguienteDanio = Time.time + tiempoInvulnerable;
+        return true;
+    }
+
+    private bool EsCheckpointLocal(Checkpoint altar) =>
+        altar != null && altar.isActiveAndEnabled && altar.orden > 0 &&
+        altar.gameObject.scene == gameObject.scene && altar.puntoReaparicion != null &&
+        altar.puntoReaparicion.gameObject.scene == gameObject.scene;
+
+    private Checkpoint BuscarCheckpoint(int orden, string id)
+    {
+        bool tieneId = !string.IsNullOrWhiteSpace(id);
+        if (requiereCheckpointIdentificado && !tieneId)
+            return null;
+
+        Checkpoint encontrado = null;
+        foreach (Checkpoint altar in FindObjectsByType<Checkpoint>())
+        {
+            if (!EsCheckpointLocal(altar))
+                continue;
+
+            if (!tieneId)
+            {
+                if (altar.orden == orden)
+                    return altar;
+                continue;
+            }
+
+            if (altar.IdPersistente != id)
+                continue;
+            if (encontrado != null)
+                return null;
+
+            encontrado = altar;
+        }
+        return encontrado;
     }
 
     private void Start()
@@ -89,20 +128,8 @@ public class PlayerVida : MonoBehaviour
         if (ordenGuardado <= 0)
             return;
 
-        Checkpoint[] altares = FindObjectsByType<Checkpoint>();
-
-        Checkpoint altarEncontrado = null;
-
-        foreach (Checkpoint altar in altares)
-        {
-            if (altar.gameObject.scene == gameObject.scene &&
-                altar.orden == ordenGuardado &&
-                altar.puntoReaparicion != null)
-            {
-                altarEncontrado = altar;
-                break;
-            }
-        }
+        string idGuardado = GuardadoPartida.ObtenerIdCheckpoint(nivel);
+        Checkpoint altarEncontrado = BuscarCheckpoint(ordenGuardado, idGuardado);
 
         if (altarEncontrado == null)
         {
@@ -114,7 +141,7 @@ public class PlayerVida : MonoBehaviour
             return;
         }
 
-        ordenCheckpointActual = ordenGuardado;
+        ordenCheckpointActual = altarEncontrado.orden;
         puntoReaparicion = altarEncontrado.puntoReaparicion.position;
 
         rb.linearVelocity = Vector2.zero;

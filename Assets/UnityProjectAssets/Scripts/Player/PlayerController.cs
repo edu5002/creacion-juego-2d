@@ -165,9 +165,22 @@ public class PlayerController : MonoBehaviour
         // Ignora contactos residuales al iniciar el salto.
         Rigidbody2D cuerpoSuelo = collision.rigidbody;
 
-        float velocidadVerticalSuelo = cuerpoSuelo != null
-            ? cuerpoSuelo.linearVelocity.y
-            : 0f;
+        float velocidadVerticalSuelo = 0f;
+
+        if (cuerpoSuelo != null)
+        {
+            PlataformaConfigurable plataforma =
+                cuerpoSuelo.GetComponent<PlataformaConfigurable>();
+
+            if (plataforma != null && plataforma.isActiveAndEnabled)
+            {
+                velocidadVerticalSuelo = plataforma.VelocidadVertical;
+            }
+            else
+            {
+                velocidadVerticalSuelo = cuerpoSuelo.linearVelocity.y;
+            }
+        }
 
         float velocidadRelativa =
             rb.linearVelocity.y - velocidadVerticalSuelo;

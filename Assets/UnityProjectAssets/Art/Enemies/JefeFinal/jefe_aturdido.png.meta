@@ -1,0 +1,310 @@
+fileFormatVersion: 2
+guid: 2a3ccf7113a758a4ab053daeb8b24778
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2487050280210635085
+    second: jefe_aturdido_0
+  - first:
+      213: 940629785879777169
+    second: jefe_aturdido_1
+  - first:
+      213: 5643839957699043745
+    second: jefe_aturdido_2
+  - first:
+      213: 4406789498653928491
+    second: jefe_aturdido_3
+  - first:
+      213: -3070866594921206147
+    second: jefe_aturdido_4
+  - first:
+      213: 995604203712074112
+    second: jefe_aturdido_5
+  - first:
+      213: 820831236018905208
+    second: jefe_aturdido_6
+  - first:
+      213: 6666500549187812270
+    second: jefe_aturdido_7
+  - first:
+      213: 3093417998343739774
+    second: jefe_aturdido_8
+  - first:
+      213: -5408329063650518403
+    second: jefe_aturdido_9
+  - first:
+      213: -618213885571958093
+    second: jefe_aturdido_10
+  - first:
+      213: -4707335140970945125
+    second: jefe_aturdido_11
+  - first:
+      213: 7620310499831452982
+    second: jefe_aturdido_12
+  - first:
+      213: -4458592479584374976
+    second: jefe_aturdido_13
+  - first:
+      213: 3041661609256906568
+    second: jefe_aturdido_14
+  - first:
+      213: 7585247855419127803
+    second: jefe_aturdido_15
+  - first:
+      213: 5859710813102293705
+    second: jefe_aturdido_16
+  - first:
+      213: 2356977307468948029
+    second: jefe_aturdido_17
+  - first:
+      213: -3331635727361978542
+    second: jefe_aturdido_18
+  - first:
+      213: -2292125700642520510
+    second: jefe_aturdido_19
+  - first:
+      213: 9067344727981324325
+    second: jefe_aturdido_20
+  - first:
+      213: 6143809901844122165
+    second: jefe_aturdido_21
+  - first:
+      213: -5290433638982962827
+    second: jefe_aturdido_22
+  - first:
+      213: 5318417369234777359
+    second: jefe_aturdido_23
+  - first:
+      213: 2718921823462855873
+    second: jefe_aturdido_24
+  - first:
+      213: 7951602523295039429
+    second: jefe_aturdido_25
+  - first:
+      213: 2831919014998629736
+    second: jefe_aturdido_26
+  - first:
+      213: 4317889925512825028
+    second: jefe_aturdido_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: jefe_aturdido_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.4951547, y: 0.2487159}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b6628572f83c7dd0800000000000000
+      internalID: -2487050280210635085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jefe_aturdido_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.4951547, y: 0.2487159}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f048c7ec9cd0d00800000000000000
+      internalID: 940629785879777169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jefe_aturdido_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.4951547, y: 0.2487159}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1aec70a82f25e40800000000000000
+      internalID: 5643839957699043745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jefe_aturdido_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.4951547, y: 0.2487159}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c603b63bf082d30800000000000000
+      internalID: 4406789498653928491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 265ed3c6edc13f34195ae2095614c2fa
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":543.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.4951547086238861,"y":0.24871590733528137},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      jefe_aturdido_0: -2487050280210635085
+      jefe_aturdido_1: 940629785879777169
+      jefe_aturdido_2: 5643839957699043745
+      jefe_aturdido_3: 4406789498653928491
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -5,6 +5,7 @@ public static class GuardadoPartida
 {
     private const string ClaveNivel = "UltimaChispa_Nivel";
     private const string ClaveCheckpoint = "UltimaChispa_Checkpoint";
+    private const string ClaveIdCheckpoint = "UltimaChispa_CheckpointId";
 
     public static bool HayPartida =>
         PlayerPrefs.HasKey(ClaveNivel) &&
@@ -21,13 +22,20 @@ public static class GuardadoPartida
         return PlayerPrefs.GetInt(ClaveCheckpoint, 0);
     }
 
-    public static void Guardar(string nombreNivel, int orden)
+    public static string ObtenerIdCheckpoint(string nombreNivel) =>
+        ObtenerCheckpoint(nombreNivel) > 0 ? PlayerPrefs.GetString(ClaveIdCheckpoint, "") : "";
+
+    public static void Guardar(string nombreNivel, int orden, string idCheckpoint = null)
     {
         if (string.IsNullOrEmpty(nombreNivel) || orden < 1)
             return;
 
         PlayerPrefs.SetString(ClaveNivel, nombreNivel);
         PlayerPrefs.SetInt(ClaveCheckpoint, orden);
+        if (string.IsNullOrWhiteSpace(idCheckpoint))
+            PlayerPrefs.DeleteKey(ClaveIdCheckpoint);
+        else
+            PlayerPrefs.SetString(ClaveIdCheckpoint, idCheckpoint);
         PlayerPrefs.Save();
 
         Debug.Log(
@@ -42,6 +50,7 @@ public static class GuardadoPartida
 
         PlayerPrefs.SetString(ClaveNivel, nombreNivel);
         PlayerPrefs.SetInt(ClaveCheckpoint, 0);
+        PlayerPrefs.DeleteKey(ClaveIdCheckpoint);
         PlayerPrefs.Save();
 
         Debug.Log($"Partida guardada: inicio de {nombreNivel}");
@@ -199,6 +208,9 @@ public static class GuardadoPartida
     public static void GuardarLuz(string nivel, bool desbloqueada, int cargas)
     {
         DatosProgreso datos = LeerProgreso();
+        if (datos.luzDesbloqueada && !desbloqueada)
+            return;
+
         datos.tieneDatosLuz = true;
         datos.luzDesbloqueada = desbloqueada;
         datos.cargasLuz = desbloqueada ? Mathf.Max(0, cargas) : 0;
@@ -224,10 +236,43 @@ public static class GuardadoPartida
         EscribirProgreso(datos, nivel);
     }
 
+    public static void ReiniciarProgresoJefe(
+    string nivel,
+    string tipo,
+    string idJefe,
+    string idVictoria,
+    string[] idsCristales)
+    {
+        if (string.IsNullOrWhiteSpace(nivel) || idsCristales == null)
+            return;
+
+        DatosProgreso progreso = LeerProgreso();
+
+        progreso.estados.RemoveAll(e =>
+            e.nivel == nivel &&
+            e.tipo == tipo &&
+            (e.id == idJefe || e.id == idVictoria));
+
+        DatosCristales cristales = LeerCristales();
+        var ids = new HashSet<string>(idsCristales);
+
+        cristales.recogidos.RemoveAll(c =>
+            c.nivel == nivel && ids.Contains(c.id));
+
+        PlayerPrefs.SetString(
+            ClaveProgreso, JsonUtility.ToJson(progreso));
+
+        PlayerPrefs.SetString(
+            ClaveCristales, JsonUtility.ToJson(cristales));
+
+        PlayerPrefs.Save();
+    }
+
     public static void BorrarPartida()
     {
         PlayerPrefs.DeleteKey(ClaveNivel);
         PlayerPrefs.DeleteKey(ClaveCheckpoint);
+        PlayerPrefs.DeleteKey(ClaveIdCheckpoint);
         PlayerPrefs.DeleteKey(ClaveCristales);
         PlayerPrefs.DeleteKey(ClaveProgreso);
         PlayerPrefs.Save();

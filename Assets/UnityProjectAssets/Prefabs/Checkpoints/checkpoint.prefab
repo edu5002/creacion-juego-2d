@@ -239,7 +239,7 @@ GameObject:
   - component: {fileID: 1899704179959644574}
   - component: {fileID: 1901926475905422505}
   m_Layer: 0
-  m_Name: checkpoint-off
+  m_Name: checkpoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

@@ -145,7 +145,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cea89158621edf24aa7f16d4d49c56d0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerCombat
-  attackCooldown: 0.6
+  attackCooldown: 0.2
   danio: 1
   puntoAtaque: {fileID: 8255628561446162447}
   radioAtaque: 0.5
@@ -179,13 +179,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 75d9dba88c9042b4f82ec06ac4aee35f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerVida
-  vidaMaxima: 8
-  tiempoInvulnerable: 1
+  vidaMaxima: 10
+  tiempoInvulnerable: 2
   fuerzaHorizontal: 6
   fuerzaVertical: 3
   duracionGolpe: 0.3
   esperaTrasMuerte: 0.5
   proteccionAlReaparecer: 2
+  requiereCheckpointIdentificado: 0
+  camaraSeguimiento: {fileID: 0}
+  limitesPorCheckpoint: []
+  balancin: {fileID: 0}
   gameOverUI: {fileID: 0}
 --- !u!50 &4496879345914529134
 Rigidbody2D:
@@ -428,7 +432,7 @@ Transform:
   m_GameObject: {fileID: 8353089512626898561}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.79, y: -0.249, z: 0}
+  m_LocalPosition: {x: 0.79, y: -0.21, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

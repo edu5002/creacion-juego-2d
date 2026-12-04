@@ -1,0 +1,470 @@
+fileFormatVersion: 2
+guid: c7ab1fa27bf5e2241a8011c8222181f5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1399605704460844983
+    second: "Fragmentos ancestrales, ra\xEDces y cristales-3_0"
+  - first:
+      213: 6854434300377962680
+    second: "Fragmentos ancestrales, ra\xEDces y cristales-3_1"
+  - first:
+      213: 2571605797833064704
+    second: "Fragmentos ancestrales, ra\xEDces y cristales-3_2"
+  - first:
+      213: -923185485459819036
+    second: "Fragmentos ancestrales, ra\xEDces y cristales-3_3"
+  - first:
+      213: -4629389085434861867
+    second: "Fragmentos ancestrales, ra\xEDces y cristales-3_4"
+  - first:
+      213: -749540102607869594
+    second: "Fragmentos ancestrales, ra\xEDces y cristales-3_5"
+  - first:
+      213: 6959678063751152236
+    second: "Fragmentos ancestrales, ra\xEDces y cristales-3_6"
+  - first:
+      213: -7222995429561562066
+    second: "Fragmentos ancestrales, ra\xEDces y cristales-3_7"
+  - first:
+      213: 7449434538689813007
+    second: "Fragmentos ancestrales, ra\xEDces y cristales-3_8"
+  - first:
+      213: -170068192639412178
+    second: "Fragmentos ancestrales, ra\xEDces y cristales-3_9"
+  - first:
+      213: 9069091928062233485
+    second: "Fragmentos ancestrales, ra\xEDces y cristales-3_10"
+  - first:
+      213: 5707417678419804552
+    second: "Fragmentos ancestrales, ra\xEDces y cristales-3_11"
+  - first:
+      213: -8341803759123143213
+    second: "Fragmentos ancestrales, ra\xEDces y cristales-3_12"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Fragmentos ancestrales, ra\xEDces y cristales-3_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1322
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bfbff709f56c6310800000000000000
+      internalID: 1399605704460844983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Fragmentos ancestrales, ra\xEDces y cristales-3_1"
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 377
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8184a0ea7df1f50800000000000000
+      internalID: 6854434300377962680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Fragmentos ancestrales, ra\xEDces y cristales-3_2"
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 0
+        width: 796
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001cc2229dd20b320800000000000000
+      internalID: 2571605797833064704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Fragmentos ancestrales, ra\xEDces y cristales-3_3"
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 128
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5fe5531bf2033f0800000000000000
+      internalID: -923185485459819036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Fragmentos ancestrales, ra\xEDces y cristales-3_4"
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 74
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6a593872b11cfb0800000000000000
+      internalID: -4629389085434861867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Fragmentos ancestrales, ra\xEDces y cristales-3_5"
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 70
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669e5277f391995f0800000000000000
+      internalID: -749540102607869594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Fragmentos ancestrales, ra\xEDces y cristales-3_6"
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 75
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6247f4335eb59060800000000000000
+      internalID: 6959678063751152236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Fragmentos ancestrales, ra\xEDces y cristales-3_7"
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 33
+        width: 36
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c86b60de3c2cb90800000000000000
+      internalID: -7222995429561562066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Fragmentos ancestrales, ra\xEDces y cristales-3_8"
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 23
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ad1208e35b16760800000000000000
+      internalID: 7449434538689813007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Fragmentos ancestrales, ra\xEDces y cristales-3_9"
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 37
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28922e31ebc3adf0800000000000000
+      internalID: -170068192639412178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Fragmentos ancestrales, ra\xEDces y cristales-3_10"
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 36
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b0387fe03ebdd70800000000000000
+      internalID: 9069091928062233485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Fragmentos ancestrales, ra\xEDces y cristales-3_11"
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 39
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8814ffaa322d43f40800000000000000
+      internalID: 5707417678419804552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Fragmentos ancestrales, ra\xEDces y cristales-3_12"
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 17
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d562778da5fb3c80800000000000000
+      internalID: -8341803759123143213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Fragmentos ancestrales, ra\xEDces y cristales-3_0": 1399605704460844983
+      "Fragmentos ancestrales, ra\xEDces y cristales-3_1": 6854434300377962680
+      "Fragmentos ancestrales, ra\xEDces y cristales-3_10": 9069091928062233485
+      "Fragmentos ancestrales, ra\xEDces y cristales-3_11": 5707417678419804552
+      "Fragmentos ancestrales, ra\xEDces y cristales-3_12": -8341803759123143213
+      "Fragmentos ancestrales, ra\xEDces y cristales-3_2": 2571605797833064704
+      "Fragmentos ancestrales, ra\xEDces y cristales-3_3": -923185485459819036
+      "Fragmentos ancestrales, ra\xEDces y cristales-3_4": -4629389085434861867
+      "Fragmentos ancestrales, ra\xEDces y cristales-3_5": -749540102607869594
+      "Fragmentos ancestrales, ra\xEDces y cristales-3_6": 6959678063751152236
+      "Fragmentos ancestrales, ra\xEDces y cristales-3_7": -7222995429561562066
+      "Fragmentos ancestrales, ra\xEDces y cristales-3_8": 7449434538689813007
+      "Fragmentos ancestrales, ra\xEDces y cristales-3_9": -170068192639412178
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

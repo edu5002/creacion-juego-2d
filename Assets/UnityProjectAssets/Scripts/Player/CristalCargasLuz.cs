@@ -17,6 +17,12 @@ public sealed class CristalCargasLuz : MonoBehaviour
 
     public event System.Action AlRecoger;
 
+    public void ConfigurarRecarga(int cantidad)
+    {
+        tipo = TipoCristal.Recarga;
+        cargasDeRecarga = Mathf.Max(1, cantidad);
+    }
+
     private void OnTriggerEnter2D(Collider2D otro)
     {
         if (recogido)

@@ -180,5 +180,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 589c7513a2aa41b47baf29f246654847, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EspinaPlanta
-  velocidad: 8
+  velocidad: 6.5
   tiempoDeVida: 4
